@@ -11,5 +11,6 @@ export default [
   { id: 'songs-christmas', title: 'Christmas songs', blurb: 'Carols in any key, from easy to gospel.', songs: ['silent-night', 'jingle-bells', 'deck-the-halls', 'we-wish-you'] },
   { id: 'songs-worship', title: 'Worship songs', blurb: 'Chord patterns of popular worship songs.', songs: [] },
   { id: 'songs-african', title: 'African praise and worship', blurb: 'Highlife praise grooves and African worship patterns.', songs: [] },
+  { id: 'songs-gospel', title: 'Gospel songs', blurb: 'Choir and contemporary gospel: chord charts and how to play them.', songs: [] },
   { id: 'practice', title: 'Daily practice', blurb: 'Short drills for every level.', courses: ['pr-daily', 'pr-12keys'] },
 ];

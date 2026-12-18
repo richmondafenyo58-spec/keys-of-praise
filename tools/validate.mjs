@@ -33,7 +33,16 @@ for (const f of files('content/songs')) {
   if (!['public-domain', 'chords-only'].includes(s.rights)) err(w, 'rights must be public-domain or chords-only');
   if (s.rights === 'chords-only') {
     if (s.bars?.some(b => b.melody?.length) || s.pickup) err(w, 'chords-only song must not contain melody or lyrics');
-    (s.sections || []).forEach((sec, i) => (sec.chords || []).forEach(t => tok(`${w} section ${i + 1}`, t)));
+    if (!s.key || !s.time) err(w, 'chords-only song needs key and time');
+    if (!s.source) err(w, 'chords-only song needs source (where the chart was checked)');
+    if (!(s.sections || []).length) err(w, 'chords-only song needs sections');
+    (s.sections || []).forEach((sec, i) => {
+      const sw = `${w} section ${i + 1}`;
+      if (!sec.name || !(sec.chords || []).length) err(sw, 'needs name and chords');
+      (sec.chords || []).forEach(t => tok(sw, t));
+      ['easy', 'richer', 'gospel'].forEach(v => { if (sec[v]) { if (sec[v].length !== sec.chords.length) err(sw, `${v} must have the same number of chords as chords`); sec[v].forEach(t => tok(`${sw} ${v}`, t)); } });
+      if (sec.lyrics || sec.melody) err(sw, 'no lyrics or melody allowed in chords-only songs');
+    });
   } else {
     const per = +String(s.time || '4/4').split('/')[0] * (String(s.time).endsWith('/8') ? 0.5 : 1);
     (s.bars || []).forEach((b, i) => {

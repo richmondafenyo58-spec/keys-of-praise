@@ -75,7 +75,7 @@ async function home() {
     const c = await getCourse(last.course); const l = c?.lessons.find(x => x.id === last.lesson);
     if (l) cont = `<a class="hero-card" href="#/l/${c.id}/${l.id}/0"><small>Continue</small><b>${esc(l.title)}</b><span>${esc(c.title)}</span></a>`;
   }
-  const groups = [['Courses', ['beginner', 'intermediate', 'advanced', 'pro']], ['Skills', ['scales', 'chords-voicings', 'reharm', 'practice']], ['Songs', ['songs-hymns', 'songs-christmas', 'songs-worship', 'songs-african']]];
+  const groups = [['Courses', ['beginner', 'intermediate', 'advanced', 'pro']], ['Skills', ['scales', 'chords-voicings', 'reharm', 'practice']], ['Songs', ['songs-worship', 'songs-african', 'songs-gospel', 'songs-hymns', 'songs-christmas']]];
   main.innerHTML = `
   <section class="home-top">
     <h1>${APP}</h1>
@@ -86,6 +86,7 @@ async function home() {
     </div>
   </section>
   ${groups.map(([g, ids]) => `<section class="lib"><h2>${g}</h2><div class="grid">${ids.map(id => { const s = sectionOf(id); if (!s) return ''; const n = (s.courses || s.songs || []).length; return `<a class="tile t-${id}" href="#/s/${id}"><b>${esc(s.title)}</b><span>${esc(s.blurb || '')}</span><small>${n ? n + (s.songs ? ' songs' : ' courses') : 'Coming soon'}</small></a>`; }).join('')}</div></section>`).join('')}
+  <section class="lib"><a class="btn primary" href="#/songs">Search all songs</a></section>
   <section class="lib"><h2>My songs</h2><div class="grid"><a class="tile t-mine" href="#/my"><b>Songs you add</b><span>Type the chords of any song once (for example Imela) and the app teaches it in all 12 keys.</span><small>${store.mySongs.length} saved</small></a></div></section>`;
 }
 
@@ -236,7 +237,7 @@ async function song(id) {
 
   if (chordsOnly) {
     h += `<div class="card song-sec"><h2>The chords</h2><p class="muted">This song is copyrighted, so the app shows its chord pattern only. Sing or hum the melody you know while you play.</p>
-      ${(s.sections || []).map((sec, k) => `<div class="secp"><h3>${esc(sec.name)}</h3><div class="chips">${sec.chords.map(t => chordBtn(t, key)).join('')}</div><button class="btn" data-practice="${k}">Practise these chords</button></div>`).join('')}
+      ${(s.sections || []).map((sec, k) => `<div class="secp"><h3>${esc(sec.name)}</h3>${[['easy', 'Easy'], ['chords', 'Chords'], ['richer', 'Richer'], ['gospel', 'Gospel']].filter(([v]) => sec[v]).map(([v, lab]) => `<div class="ver"><b>${lab}</b><div class="chips">${sec[v].map(t => chordBtn(Array.isArray(t) ? t[0] : t, key)).join('')}</div><button class="btn" data-practice="${k}" data-ver="${v}">Practise</button></div>`).join('')}</div>`).join('')}
       <div class="see-kbd"></div></div><div class="card"><div class="player"></div></div>`;
   } else {
     h += `<div class="card song-sec"><h2>1. The chords${s.bars.some(b => b.melody) ? ' and words' : ''}</h2><p class="muted">Tap a chord to hear it. Numbers under each chord stay the same in every key.</p>${barsChart(s, key, 1, s.bars.length, level)}<div class="see-kbd"></div></div>
@@ -268,7 +269,7 @@ async function song(id) {
     if (pr) {
       cleanup.forEach(f => f()); cleanup = [];
       const sec = s.sections[+pr.dataset.practice];
-      mountPlayer(main.querySelector('.player'), targetEvents({ chords: sec.chords, beats: 4, voicing: 'close' }, key, 'both'), { practice: 'both', mode: 'wait', tempo: s.bpm || 70 });
+      mountPlayer(main.querySelector('.player'), targetEvents({ chords: sec[pr.dataset.ver || 'chords'], beats: 4, voicing: 'close' }, key, 'both'), { practice: 'both', mode: 'wait', tempo: s.bpm || 70 });
       main.querySelector('.player').scrollIntoView({ block: 'nearest' });
     }
   }, { signal: routeAbort.signal });
@@ -278,7 +279,7 @@ function altChords(s, key, level) {
   const out = [];
   if (s.rights === 'chords-only' || !s.bars.some(b => b.melody)) {
     const seen = new Set();
-    const toks = s.rights === 'chords-only' ? s.sections.flatMap(x => x.chords) : s.bars.flatMap(b => b.chords.map(c => c[0]));
+    const toks = (s.rights === 'chords-only' ? s.sections.flatMap(x => x.chords) : s.bars.flatMap(b => b.chords)).map(c => (Array.isArray(c) ? c[0] : c));
     toks.forEach(t => {
       const d = t.split(/[:/@]/)[0]; if (!CH[d] || seen.has(d)) return; seen.add(d);
       const x = CH[d];
@@ -293,6 +294,27 @@ function altChords(s, key, level) {
     out.push(`<div class="alt"><b>Bar ${i + 1}</b> <span class="muted">melody on ${P(spellSimple(key, d))}${first[3] ? ` ("${esc(first[3])}")` : ''}, chord ${P(resolve(barChords(s, i, level)[0][0], key).symbol)}</span><div class="chips">${opts}</div></div>`);
   });
   return out.join('');
+}
+
+// ---------- ALL SONGS (search + filter) ----------
+const CATS = [['all', 'All'], ['worship', 'Worship'], ['african', 'African'], ['gospel', 'Gospel'], ['hymn', 'Hymns'], ['christmas', 'Christmas'], ['mine', 'My songs']];
+let songFilter = { cat: 'all', q: '' };
+async function allSongs() {
+  const ids = [...new Set(library.flatMap(s => s.songs || []))];
+  const songs = [...(await Promise.all(ids.map(getSong))).filter(Boolean), ...store.mySongs];
+  main.innerHTML = header('#/', 'Songs', `${songs.length} songs. Every song works in all 12 keys.`) +
+    `<div class="card"><label class="search"><span>Search</span><input id="sq" type="search" placeholder="Song title or artist" value="${esc(songFilter.q)}" autocomplete="off"></label>
+    <div class="filters" role="group" aria-label="Song type">${CATS.map(([c, l]) => `<button class="btn ${songFilter.cat === c ? 'primary' : ''}" data-cat="${c}">${l}</button>`).join('')}</div></div><div class="list" id="songlist"></div>`;
+  const draw = () => {
+    const q = songFilter.q.toLowerCase().trim();
+    const list = songs.filter(s => (songFilter.cat === 'all' || s.category === songFilter.cat) && (!q || (s.title + ' ' + (s.credit || '')).toLowerCase().includes(q)))
+      .sort((a, b) => a.title.localeCompare(b.title));
+    main.querySelector('#songlist').innerHTML = list.length ? list.map(s => `<a class="row" href="#/song/${s.id}"><span class="num">♪</span><div><b>${esc(s.title)}</b><small>${esc(s.credit || '')} · ${s.rights === 'public-domain' ? 'full lesson with melody' : s.rights === 'mine' ? 'your song' : 'chord pattern'} · key ${P(s.key || 'C')}</small></div><span class="go">›</span></a>`).join('')
+      : `<div class="empty"><p>No songs match. Try another word, or <a href="#/my/edit/new">add it yourself</a>.</p></div>`;
+  };
+  draw();
+  main.querySelector('#sq').addEventListener('input', e => { songFilter.q = e.target.value; draw(); });
+  main.querySelector('.filters').addEventListener('click', e => { const b = e.target.closest('[data-cat]'); if (!b) return; songFilter.cat = b.dataset.cat; main.querySelectorAll('[data-cat]').forEach(x => x.classList.toggle('primary', x === b)); draw(); });
 }
 
 // ---------- MY SONGS ----------
@@ -374,6 +396,7 @@ async function route() {
     else if (p[0] === 's') await section(p[1]);
     else if (p[0] === 'c') await course(p[1]);
     else if (p[0] === 'l') await lesson(p[1], p[2], p[3]);
+    else if (p[0] === 'songs') await allSongs();
     else if (p[0] === 'song') await song(p[1]);
     else if (p[0] === 'my' && p[1] === 'edit') editSong(p[2]);
     else if (p[0] === 'my') mySongs();
