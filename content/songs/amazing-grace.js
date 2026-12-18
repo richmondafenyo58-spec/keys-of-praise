@@ -1,0 +1,31 @@
+// Amazing Grace — public domain (words John Newton 1779, tune "New Britain").
+export default {
+  id: 'amazing-grace', title: 'Amazing Grace', category: 'hymn', rights: 'public-domain',
+  credit: 'Traditional hymn (John Newton, 1779)', key: 'G', time: '3/4', bpm: 72,
+  pickup: [['5', -1, 1, 'A-']],
+  bars: [
+    { chords: [['1', 3]], melody: [['1', 0, 2, 'maz-'], ['3', 0, 0.5, 'ing'], ['1', 0, 0.5]] },
+    { chords: [['1', 3]], melody: [['3', 0, 2, 'grace'], ['2', 0, 1, 'how']] },
+    { chords: [['4', 3]], melody: [['1', 0, 2, 'sweet'], ['6', -1, 1, 'the']] },
+    { chords: [['1', 3]], melody: [['5', -1, 2, 'sound'], ['5', -1, 1, 'that']] },
+    { chords: [['1', 3]], melody: [['1', 0, 2, 'saved'], ['3', 0, 0.5, 'a'], ['1', 0, 0.5]] },
+    { chords: [['1', 3]], melody: [['3', 0, 2, 'wretch'], ['2', 0, 1, 'like']] },
+    { chords: [['5', 3]], melody: [['5', 0, 3, 'me.']] },
+    { chords: [['5', 3]], melody: [['5', 0, 2], ['3', 0, 1, 'I']] },
+    { chords: [['1', 3]], melody: [['5', 0, 2, 'once'], ['3', 0, 0.5, 'was'], ['1', 0, 0.5]] },
+    { chords: [['1', 3]], melody: [['3', 0, 2, 'lost'], ['2', 0, 1, 'but']] },
+    { chords: [['4', 3]], melody: [['1', 0, 2, 'now'], ['6', -1, 1, 'am']] },
+    { chords: [['1', 3]], melody: [['5', -1, 2, 'found,'], ['5', -1, 1, 'was']] },
+    { chords: [['1', 3]], melody: [['1', 0, 2, 'blind'], ['3', 0, 0.5, 'but'], ['1', 0, 0.5]] },
+    { chords: [['1', 2], ['5:7', 1]], melody: [['3', 0, 2, 'now'], ['2', 0, 1, 'I']] },
+    { chords: [['1', 3]], melody: [['1', 0, 3, 'see.']] },
+    { chords: [['1', 3]], melody: [['r', 0, 3]] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 16 }],
+  levels: {
+    easy: ['1', '1', '4', '1', '1', '1', '5', '5', '1', '1', '4', '1', '1', [['1', 2], ['5:7', 1]], '1', '1'],
+    richer: ['1:add9', '3:m7', '4:maj9', '1/5', '6:m7', '3:m7', '4/5', '5:7', '1/3', '6:m7', '4:maj9', '1/5', '6:m7', '4:maj7/5', '1:add9', '1'],
+    gospel: ['1:add9', '1:7/3', '4:maj9', '1/5', '6:m9', [['3:m7', 2], ['6:7sus4', 1]], '2:m11', '5:9sus4', '1/3', '4:maj7', '#4:m7b5', '1/5', '6:m9', [['2:m9', 2], ['5:9', 1]], '1:add9', [['4:m6', 1.5], ['1:69', 1.5]]],
+  },
+  tips: ['Play one level per verse and build up: easy on verse 1, gospel on the last verse.'],
+};
