@@ -1,0 +1,31 @@
+// Holy, Holy, Holy — public domain. Words Reginald Heber, 1826; music NICAEA, John B. Dykes, 1861.
+export default {
+  id: 'h-holy-holy-holy', title: "Holy, Holy, Holy", category: 'hymn', rights: 'public-domain',
+  credit: "Words Reginald Heber, 1826; music NICAEA, John B. Dykes, 1861",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (Holy, Holy, Holy, tune Nicaea).",
+  key: 'D', time: '4/4', bpm: 80,
+  bars: [
+    { chords: [['1', 2], ['6:m', 2]], melody: [['1', 0, 1, 'Ho-'], ['1', 0, 1, 'ly,'], ['3', 0, 1, 'ho-'], ['3', 0, 1, 'ly,']] },
+    { chords: [['5', 2], ['1', 2]], melody: [['5', 0, 2, 'ho-'], ['5', 0, 2, 'ly!']] },
+    { chords: [['4', 4]], melody: [['6', 0, 2, 'Lord'], ['6', 0, 1, 'God'], ['6', 0, 1, 'Al-']] },
+    { chords: [['1', 4]], melody: [['5', 0, 2, 'might-'], ['3', 0, 2, 'y!']] },
+    { chords: [['5/7', 2], ['1', 2]], melody: [['5', 0, 1.5, 'Ear-'], ['5', 0, 0.5, 'ly'], ['5', 0, 1, 'in'], ['5', 0, 1, 'the']] },
+    { chords: [['6:m', 2], ['5/7', 2]], melody: [['1', 1, 2, 'morn-'], ['7', 0, 1, 'ing'], ['5', 0, 1, 'our']] },
+    { chords: [['7:m', 2], ['2:7', 2]], melody: [['2', 0, 1, 'song'], ['5', 0, 1, 'shall'], ['6', 0, 1.5, 'rise'], ['5', 0, 0.5, 'to']] },
+    { chords: [['5', 2], ['5:7', 2]], melody: [['5', 0, 4, 'Thee;']] },
+    { chords: [['1', 2], ['6:m', 2]], melody: [['1', 0, 1, 'Ho-'], ['1', 0, 1, 'ly,'], ['3', 0, 1, 'ho-'], ['3', 0, 1, 'ly,']] },
+    { chords: [['5', 2], ['1', 2]], melody: [['5', 0, 2, 'ho-'], ['5', 0, 2, 'ly,']] },
+    { chords: [['4', 4]], melody: [['6', 0, 1.5, 'mer-'], ['6', 0, 0.5, 'ci-'], ['6', 0, 1, 'ful'], ['6', 0, 1, 'and']] },
+    { chords: [['1', 4]], melody: [['5', 0, 2, 'might-'], ['5', 0, 2, 'y!']] },
+    { chords: [['6:m', 2], ['1/3', 2]], melody: [['1', 1, 2, 'God'], ['5', 0, 1, 'in'], ['5', 0, 1, 'three']] },
+    { chords: [['4', 2], ['1', 2]], melody: [['6', 0, 2, 'Per-'], ['3', 0, 2, 'sons,']] },
+    { chords: [['4', 2], ['5:7', 2]], melody: [['4', 0, 1, 'bless-'], ['2', 0, 1, 'ed'], ['2', 0, 1.5, 'Trin-'], ['1', 0, 0.5, 'i-']] },
+    { chords: [['1', 4]], melody: [['1', 0, 4, 'ty!']] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 16 }],
+  levels: {
+    easy: ['1', [['5', 2], ['1', 2]], '4', '1', [['5', 2], ['1', 2]], [['1', 2], ['5', 2]], [['5', 2], ['4', 2]], '5', '1', [['5', 2], ['1', 2]], '4', '1', '1', [['4', 2], ['1', 2]], [['4', 2], ['5', 2]], '1'],
+    gospel: [[['1:add9', 2], ['6:m7', 2]], [['2:m7/5', 2], ['1:add9', 1], ['1:7', 1]], '4:maj7', '1:add9', [['5/7', 2], ['1:add9', 2]], [['6:m7', 2], ['5/7', 2]], [['7:m7', 2], ['2:7', 2]], [['2:m7/5', 2], ['2:m7/5', 2]], [['1:add9', 2], ['6:m7', 2]], [['2:m7/5', 2], ['1:add9', 1], ['1:7', 1]], '4:maj7', '1:add9', [['6:m7', 2], ['1/3', 1], ['1:7', 1]], [['4:maj7', 2], ['1:add9', 1], ['1:7', 1]], [['4:maj7', 2], ['2:m7/5', 2]], '1:69'],
+  },
+  tips: ["The opening climbs 1-1-3-3-5: one chord per word \"Holy\". Play full, strong chords.", "Line 3 repeats line 1, so you only have three different lines to learn.", "A stately hymn: keep a steady beat, no rushing."],
+};

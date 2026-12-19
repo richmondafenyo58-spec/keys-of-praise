@@ -1,0 +1,31 @@
+// Abide with Me — public domain. Words Henry F. Lyte, 1847; music EVENTIDE, William H. Monk, 1861.
+export default {
+  id: 'h-abide-with-me', title: "Abide with Me", category: 'hymn', rights: 'public-domain',
+  credit: "Words Henry F. Lyte, 1847; music EVENTIDE, William H. Monk, 1861",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (Abide with Me, tune Eventide).",
+  key: 'Eb', time: '4/4', bpm: 66,
+  bars: [
+    { chords: [['1', 2], ['3:m', 2]], melody: [['3', 0, 2, 'A-'], ['3', 0, 1, 'bide'], ['2', 0, 1, 'with']] },
+    { chords: [['6:m', 2], ['1/3', 2]], melody: [['1', 0, 2, 'me;'], ['5', 0, 2, 'fast']] },
+    { chords: [['4', 2], ['6:m', 2]], melody: [['6', 0, 1, 'falls'], ['5', 0, 1, 'the'], ['5', 0, 1, 'e-'], ['4', 0, 1, 'ven-']] },
+    { chords: [['1', 4]], melody: [['3', 0, 4, 'tide;']] },
+    { chords: [['1', 2], ['4', 2]], melody: [['3', 0, 2, 'The'], ['4', 0, 1, 'dark-'], ['5', 0, 1, 'ness']] },
+    { chords: [['4', 2], ['1', 2]], melody: [['6', 0, 2, 'deep-'], ['5', 0, 2, 'ens;']] },
+    { chords: [['2:m', 2], ['1', 2]], melody: [['4', 0, 1, 'Lord,'], ['2', 0, 1, 'with'], ['3', 0, 1, 'me'], ['#4', 0, 1, 'a-']] },
+    { chords: [['5', 4]], melody: [['5', 0, 4, 'bide.']] },
+    { chords: [['1', 2], ['3:m', 2]], melody: [['3', 0, 2, 'When'], ['3', 0, 1, 'oth-'], ['2', 0, 1, 'er']] },
+    { chords: [['6:m', 2], ['1/3', 2]], melody: [['1', 0, 2, 'help-'], ['5', 0, 2, 'ers']] },
+    { chords: [['1/3', 2], ['4', 2]], melody: [['5', 0, 1, 'fail'], ['4', 0, 1, 'and'], ['4', 0, 1, 'com-'], ['3', 0, 1, 'forts']] },
+    { chords: [['2:m', 4]], melody: [['2', 0, 4, 'flee,']] },
+    { chords: [['5:7', 2], ['1/3', 2]], melody: [['2', 0, 2, 'Help'], ['3', 0, 1, 'of'], ['4', 0, 1, 'the']] },
+    { chords: [['1', 2], ['6:m', 2]], melody: [['3', 0, 1, 'help-'], ['2', 0, 1, 'less,'], ['1', 0, 1, 'O'], ['4', 0, 1, 'a-']] },
+    { chords: [['1/5', 2], ['5', 2]], melody: [['3', 0, 2, 'bide'], ['2', 0, 2, 'with']] },
+    { chords: [['1', 4]], melody: [['1', 0, 4, 'me.']] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 16 }],
+  levels: {
+    easy: ['1', '1', [['4', 2], ['1', 2]], '1', [['1', 2], ['4', 2]], [['4', 2], ['1', 2]], [['4', 2], ['1', 2]], '5', '1', '1', [['1', 2], ['4', 2]], '5', [['5', 2], ['1', 2]], '1', [['1', 2], ['5', 2]], '1'],
+    gospel: [[['1:add9', 2], ['3:m7', 2]], [['6:m7', 2], ['1/3', 1], ['1:7', 1]], [['4:maj7', 2], ['6:m7', 2]], '1:add9', [['1:add9', 2], ['4:maj7', 2]], [['4:maj7', 2], ['1:add9', 1], ['6:7', 1]], [['2:m7', 2], ['1:add9', 2]], '2:m7/5', [['1:add9', 2], ['3:m7', 2]], [['6:m7', 2], ['1/3', 2]], [['1/3', 2], ['4:maj7', 1], ['6:7', 1]], '2:m7', [['2:m7/5', 2], ['1/3', 2]], [['1:add9', 2], ['6:m7', 2]], [['1/5', 2], ['2:m7/5', 2]], '1:69'],
+  },
+  tips: ["Very slow and calm, one chord per beat in the hymn book. The simple chart here is a good start.", "Bar 7 has the sharp 4 leading up to the 5: that is the 2 chord played major (2 or 2⁷).", "Often sung at funerals and evening services. Use the soft pedal and keep the left hand low."],
+};

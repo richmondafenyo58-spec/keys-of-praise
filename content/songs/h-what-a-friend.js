@@ -1,0 +1,31 @@
+// What a Friend We Have in Jesus — public domain. Words Joseph M. Scriven, 1855; music CONVERSE (ERIE), Charles C. Converse, 1868.
+export default {
+  id: 'h-what-a-friend', title: "What a Friend We Have in Jesus", category: 'hymn', rights: 'public-domain',
+  credit: "Words Joseph M. Scriven, 1855; music CONVERSE (ERIE), Charles C. Converse, 1868",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (What a Friend We Have in Jesus, tune Erie/Converse).",
+  key: 'F', time: '4/4', bpm: 88,
+  bars: [
+    { chords: [['1', 2], ['4', 2]], melody: [['5', 0, 1.5, 'What'], ['5', 0, 0.5, 'a'], ['6', 0, 0.5, 'friend'], ['5', 0, 0.5, 'we'], ['3', 0, 0.5, 'have'], ['1', 0, 0.5, 'in']] },
+    { chords: [['4', 4]], melody: [['1', 0, 2, 'Je-'], ['6', -1, 2, 'sus,']] },
+    { chords: [['1', 4]], melody: [['5', -1, 1.5, 'All'], ['1', 0, 0.5, 'our'], ['3', 0, 0.5, 'sins'], ['1', 0, 0.5, 'and'], ['5', 0, 0.5, 'griefs'], ['3', 0, 0.5, 'to']] },
+    { chords: [['5', 4]], melody: [['2', 0, 4, 'bear!']] },
+    { chords: [['1/3', 2], ['4', 2]], melody: [['5', 0, 1.5, 'What'], ['5', 0, 0.5, 'a'], ['6', 0, 0.5, 'priv-'], ['5', 0, 0.5, 'i-'], ['3', 0, 0.5, 'lege'], ['1', 0, 0.5, 'to']] },
+    { chords: [['4', 4]], melody: [['1', 0, 2, 'car-'], ['6', -1, 2, 'ry']] },
+    { chords: [['1/5', 4]], melody: [['5', -1, 1.5, 'Ev-'], ['1', 0, 0.5, 'ery-'], ['3', 0, 0.5, 'thing'], ['2', 0, 0.5, 'to'], ['1', 0, 0.5, 'God'], ['7', -1, 0.5, 'in']] },
+    { chords: [['1', 4]], melody: [['1', 0, 4, 'prayer!']] },
+    { chords: [['5', 4]], melody: [['2', 0, 1.5, 'O'], ['#1', 0, 0.5, 'what'], ['2', 0, 0.5, 'peace'], ['3', 0, 0.5, 'we'], ['4', 0, 0.5, 'of-'], ['2', 0, 0.5, 'ten']] },
+    { chords: [['1', 4]], melody: [['3', 0, 2, 'for-'], ['5', 0, 2, 'feit,']] },
+    { chords: [['4', 2], ['1/3', 2]], melody: [['6', 0, 1.5, 'O'], ['6', 0, 0.5, 'what'], ['5', 0, 0.5, 'need-'], ['3', 0, 0.5, 'less'], ['4', 0, 0.5, 'pain'], ['3', 0, 0.5, 'we']] },
+    { chords: [['5', 4]], melody: [['2', 0, 4, 'bear,']] },
+    { chords: [['1/3', 2], ['4', 2]], melody: [['5', 0, 1.5, 'All'], ['5', 0, 0.5, 'be-'], ['6', 0, 0.5, 'cause'], ['5', 0, 0.5, 'we'], ['3', 0, 0.5, 'do'], ['1', 0, 0.5, 'not']] },
+    { chords: [['4', 4]], melody: [['1', 0, 2, 'car-'], ['6', -1, 2, 'ry']] },
+    { chords: [['1/5', 4]], melody: [['5', -1, 1.5, 'Ev-'], ['1', 0, 0.5, 'ery-'], ['3', 0, 0.5, 'thing'], ['2', 0, 0.5, 'to'], ['1', 0, 0.5, 'God'], ['7', -1, 0.5, 'in']] },
+    { chords: [['1', 4]], melody: [['1', 0, 4, 'prayer!']] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 16 }],
+  levels: {
+    easy: [[['1', 2], ['4', 2]], '4', '1', '5', [['1', 2], ['4', 2]], '4', '1', '1', '5', '1', [['4', 2], ['1', 2]], '5', [['1', 2], ['4', 2]], '4', '1', '1'],
+    gospel: [[['1:add9', 2], ['4:maj7', 2]], '4:maj7', [['1:add9', 3], ['4/5', 1]], '2:m7/5', [['1/3', 2], ['4:maj7', 2]], '4:maj7', '1/5', [['1:add9', 3], ['4/5', 1]], '2:m7/5', [['1:add9', 3], ['1:7', 1]], [['4:maj7', 2], ['1/3', 1], ['4/5', 1]], '2:m7/5', [['1/3', 2], ['4:maj7', 2]], '4:maj7', '1/5', '1:69'],
+  },
+  tips: ["The same two-bar phrase comes back four times. Learn bars 1-4 well and most of the hymn is done.", "Bars 9-12 (O what peace...) move to the 5 chord and the 2 chord: this is the \"bridge\" of the hymn.", "A gentle 4/4. The left hand can play bass on beat 1 and the chord on beats 2, 3 and 4."],
+};

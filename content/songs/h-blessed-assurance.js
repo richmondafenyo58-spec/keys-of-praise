@@ -1,0 +1,31 @@
+// Blessed Assurance — public domain. Words Fanny J. Crosby, 1873; music ASSURANCE, Phoebe P. Knapp, 1873.
+export default {
+  id: 'h-blessed-assurance', title: "Blessed Assurance", category: 'hymn', rights: 'public-domain',
+  credit: "Words Fanny J. Crosby, 1873; music ASSURANCE, Phoebe P. Knapp, 1873",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (Blessed Assurance, tune Assurance).",
+  key: 'D', time: '9/8', bpm: 100,
+  bars: [
+    { chords: [['1', 4.5]], melody: [['3', 0, 0.5, 'Bless-'], ['2', 0, 0.5, 'ed'], ['1', 0, 0.5, 'as-'], ['5', 0, 1.5, 'sur-'], ['5', 0, 1.5, 'ance,']] },
+    { chords: [['4', 1.5], ['1', 3]], melody: [['4', 0, 0.5, 'Je-'], ['5', 0, 0.5, 'sus'], ['6', 0, 0.5, 'is'], ['5', 0, 3, 'mine!']] },
+    { chords: [['1', 3], ['5', 1.5]], melody: [['5', 0, 0.5, 'O'], ['3', 0, 0.5, 'what'], ['5', 0, 0.5, 'a'], ['1', 1, 1.5, 'fore-'], ['7', 0, 1, 'taste'], ['7', 0, 0.5, 'of']] },
+    { chords: [['2:7', 1.5], ['5', 3]], melody: [['6', 0, 0.5, 'glo-'], ['5', 0, 0.5, 'ry'], ['#4', 0, 0.5, 'di-'], ['5', 0, 3, 'vine!']] },
+    { chords: [['1', 4.5]], melody: [['3', 0, 0.5, 'Heir'], ['2', 0, 0.5, 'of'], ['1', 0, 0.5, 'sal-'], ['5', 0, 1.5, 'va-'], ['5', 0, 1.5, 'tion,']] },
+    { chords: [['4', 1.5], ['1', 3]], melody: [['4', 0, 0.5, 'pur-'], ['5', 0, 0.5, 'chase'], ['6', 0, 0.5, 'of'], ['5', 0, 3, 'God,']] },
+    { chords: [['1', 1.5], ['2:m', 3]], melody: [['1', 0, 0.5, 'Born'], ['2', 0, 0.5, 'of'], ['3', 0, 0.5, 'His'], ['4', 0, 1.5, 'Spir-'], ['2', 0, 1.5, 'it,']] },
+    { chords: [['1/5', 1.5], ['1', 3]], melody: [['1', 0, 0.5, 'washed'], ['2', 0, 0.5, 'in'], ['7', -1, 0.5, 'His'], ['1', 0, 3, 'blood.']] },
+    { chords: [['1', 4.5]], melody: [['5', 0, 0.5, 'This'], ['5', 0, 0.5, 'is'], ['5', 0, 0.5, 'my'], ['1', 1, 1.5, 'sto-'], ['5', 0, 1.5, 'ry,']] },
+    { chords: [['4', 1.5], ['1', 3]], melody: [['6', 0, 0.5, 'this'], ['6', 0, 0.5, 'is'], ['6', 0, 0.5, 'my'], ['5', 0, 3, 'song,']] },
+    { chords: [['1', 1.5], ['4', 1.5], ['1/3', 1.5]], melody: [['5', 0, 0.5, 'Prais-'], ['5', 0, 0.5, 'ing'], ['5', 0, 0.5, 'my'], ['6', 0, 1.5, 'Sav-'], ['1', 1, 1.5, 'ior']] },
+    { chords: [['5', 4.5]], melody: [['7', 0, 0.5, 'all'], ['7', 0, 0.5, 'the'], ['6', 0, 0.5, 'day'], ['7', 0, 3, 'long;']] },
+    { chords: [['5:7', 1.5], ['1', 3]], melody: [['7', 0, 0.5, 'This'], ['1', 1, 0.5, 'is'], ['2', 1, 0.5, 'my'], ['1', 1, 1.5, 'sto-'], ['5', 0, 1.5, 'ry,']] },
+    { chords: [['4', 1.5], ['1', 3]], melody: [['6', 0, 0.5, 'this'], ['5', 0, 0.5, 'is'], ['6', 0, 0.5, 'my'], ['5', 0, 3, 'song,']] },
+    { chords: [['1/3', 1.5], ['2:m', 3]], melody: [['1', 0, 0.5, 'Prais-'], ['2', 0, 0.5, 'ing'], ['3', 0, 0.5, 'my'], ['4', 0, 1.5, 'Sav-'], ['2', 0, 1.5, 'ior']] },
+    { chords: [['1/5', 1.5], ['1', 3]], melody: [['1', 0, 0.75, 'all'], ['2', 0, 0.25, 'the'], ['7', -1, 0.5, 'day'], ['1', 0, 3, 'long.']] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 8 }, { name: 'Refrain', from: 9, to: 16 }],
+  levels: {
+    easy: ['1', [['4', 1.5], ['1', 3]], [['1', 3], ['5', 1.5]], [['4', 1.5], ['5', 3]], '1', [['4', 1.5], ['1', 3]], [['1', 1.5], ['4', 3]], '1', '1', [['4', 1.5], ['1', 3]], [['1', 1.5], ['4', 1.5], ['1', 1.5]], '5', [['5', 1.5], ['1', 3]], [['4', 1.5], ['1', 3]], [['1', 1.5], ['4', 3]], '1'],
+    gospel: [[['1:add9', 3.5], ['1:7', 1]], [['4:maj7', 1.5], ['1:add9', 3]], [['1:add9', 3], ['5:7', 1.5]], [['2:7', 1.5], ['2:m7/5', 3]], [['1:add9', 3.5], ['1:7', 1]], [['4:maj7', 1.5], ['1:add9', 3]], [['1:add9', 1.5], ['2:m7', 3]], [['1/5', 1.5], ['1:add9', 3]], [['1:add9', 3.5], ['1:7', 1]], [['4:maj7', 1.5], ['1:add9', 3]], [['1:add9', 1.5], ['4:maj7', 1.5], ['1/3', 1.5]], '5:7', [['5:7', 1.5], ['1:add9', 2], ['1:7', 1]], [['4:maj7', 1.5], ['1:add9', 3]], [['1/3', 1.5], ['2:m7', 3]], [['1/5', 1.5], ['1:69', 3]]],
+  },
+  tips: ["9/8 time: three slow beats per bar, each split in three (1-2-3, 2-2-3, 3-2-3). It should rock gently.", "Almost every bar starts with three quick notes leading to a long one. Lean on the long note.", "The refrain \"This is my story\" climbs to the high notes: let it ring out."],
+};

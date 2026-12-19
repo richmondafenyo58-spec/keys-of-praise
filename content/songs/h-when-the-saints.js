@@ -1,0 +1,31 @@
+// When the Saints Go Marching In — public domain. Traditional African-American spiritual, first printed 1896.
+export default {
+  id: 'h-when-the-saints', title: "When the Saints Go Marching In", category: 'gospel', rights: 'public-domain',
+  credit: "Traditional African-American spiritual, first printed 1896",
+  source: "Traditional melody as printed in public-domain gospel songbooks; no copyright applies to the song. Transcribed in F.",
+  key: 'F', time: '4/4', bpm: 120,
+  bars: [
+    { chords: [['1', 4]], melody: [['r', 0, 1], ['1', 0, 1, 'Oh,'], ['3', 0, 1, 'when'], ['4', 0, 1, 'the']] },
+    { chords: [['1', 4]], melody: [['5', 0, 4, 'saints']] },
+    { chords: [['1', 4]], melody: [['r', 0, 1], ['1', 0, 1, 'go'], ['3', 0, 1, 'march-'], ['4', 0, 1, 'ing']] },
+    { chords: [['1', 4]], melody: [['5', 0, 4, 'in,']] },
+    { chords: [['1', 4]], melody: [['r', 0, 1], ['1', 0, 1, 'Oh,'], ['3', 0, 1, 'when'], ['4', 0, 1, 'the']] },
+    { chords: [['1', 4]], melody: [['5', 0, 2, 'saints'], ['3', 0, 2, 'go']] },
+    { chords: [['1', 4]], melody: [['1', 0, 2, 'march-'], ['3', 0, 2, 'ing']] },
+    { chords: [['5:7', 4]], melody: [['2', 0, 4, 'in,']] },
+    { chords: [['1', 4]], melody: [['r', 0, 1], ['3', 0, 1, 'O'], ['3', 0, 1, 'Lord,'], ['2', 0, 1, 'I']] },
+    { chords: [['1:7', 4]], melody: [['1', 0, 3, 'want'], ['1', 0, 1, 'to']] },
+    { chords: [['4:maj7', 4]], melody: [['3', 0, 2, 'be'], ['5', 0, 1, 'in'], ['5', 0, 1, 'that']] },
+    { chords: [['4:add9', 4]], melody: [['5', 0, 1, 'num-'], ['4', 0, 3, 'ber,']] },
+    { chords: [['1', 4]], melody: [['r', 0, 1], ['1', 0, 1, 'When'], ['3', 0, 1, 'the'], ['4', 0, 1, 'saints']] },
+    { chords: [['1', 4]], melody: [['5', 0, 2, 'go'], ['3', 0, 2, 'march-']] },
+    { chords: [['1', 2], ['5:7', 2]], melody: [['1', 0, 2, 'ing'], ['2', 0, 2, 'in.']] },
+    { chords: [['1', 4]], melody: [['1', 0, 4]] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 16 }],
+  levels: {
+    easy: ['1', '1', '1', '1', '1', '1', '1', '5', '1', '1', '4', '4', '1', '1', [['1', 2], ['5', 2]], '1'],
+    gospel: ['1:add9', '1:add9', '1:add9', '1:add9', '1:add9', '1:add9', '1:add9', '2:m7/5', '1:add9', [['1:7', 3], ['1:7', 1]], '4:maj7', [['4:add9', 3], ['5:7', 1]], '1:add9', '1:add9', [['1:add9', 2], ['2:m7/5', 2]], '1:69'],
+  },
+  tips: ["Each phrase starts after a rest on beat 1: count \"(1) Oh when the | SAINTS\".", "Play it as a slow march first, then fast and joyful with a swing feel.", "Bar 10 uses the 1⁷ chord, which pulls strongly to the 4 chord in bar 11."],
+};

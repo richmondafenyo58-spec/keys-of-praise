@@ -1,0 +1,31 @@
+// Swing Low, Sweet Chariot — public domain. African-American spiritual (attributed to Wallace Willis, c. 1862).
+export default {
+  id: 'h-swing-low', title: "Swing Low, Sweet Chariot", category: 'gospel', rights: 'public-domain',
+  credit: "African-American spiritual (attributed to Wallace Willis, c. 1862)",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (Swing Low, Sweet Chariot). Refrain transcribed from the score; the verse, printed there at double speed, is written here in the same note values as the refrain.",
+  key: 'F', time: '2/4', bpm: 56,
+  bars: [
+    { chords: [['1', 2]], melody: [['3', 0, 0.5, 'Swing'], ['3', 0, 1, 'low,'], ['3', 0, 0.5, 'sweet']] },
+    { chords: [['1', 1], ['4', 1]], melody: [['3', 0, 0.75, 'char-'], ['3', 0, 0.25, 'i-'], ['6', -1, 0.25, 'ot,'], ['5', -1, 0.75]] },
+    { chords: [['1', 2]], melody: [['1', 0, 0.25, 'Com-'], ['1', 0, 0.25, 'ing'], ['1', 0, 0.25, 'for'], ['1', 0, 0.25, 'to'], ['3', 0, 0.25, 'car-'], ['3', 0, 0.25, 'ry'], ['5', 0, 0.5, 'me']] },
+    { chords: [['5:7', 2]], melody: [['5', 0, 2, 'home,']] },
+    { chords: [['4', 1], ['1', 1]], melody: [['6', 0, 0.25, 'Swing'], ['5', 0, 0.25], ['3', 0, 1, 'low,'], ['5', 0, 0.5, 'sweet']] },
+    { chords: [['1', 1], ['4', 1]], melody: [['1', 0, 0.75, 'char-'], ['1', 0, 0.25, 'i-'], ['6', -1, 0.25, 'ot,'], ['5', -1, 0.75]] },
+    { chords: [['1', 1.5], ['5:7', 0.5]], melody: [['1', 0, 0.25, 'Com-'], ['1', 0, 0.25, 'ing'], ['1', 0, 0.25, 'for'], ['1', 0, 0.25, 'to'], ['3', 0, 0.25, 'car-'], ['3', 0, 0.25, 'ry'], ['2', 0, 0.5, 'me']] },
+    { chords: [['1', 2]], melody: [['1', 0, 1.5, 'home.'], ['3', 0, 0.5, 'I']] },
+    { chords: [['1', 2]], melody: [['5', 0, 0.5, 'looked'], ['1', 0, 0.25, 'o-'], ['6', -1, 0.25, 'ver'], ['1', 0, 0.5, 'Jor-'], ['1', 0, 0.25, 'dan,'], ['6', -1, 0.25, 'and']] },
+    { chords: [['1', 2]], melody: [['1', 0, 0.25, 'what'], ['1', 0, 0.25, 'did'], ['1', 0, 0.5, 'I'], ['6', -1, 0.25, 'see,'], ['5', -1, 0.75]] },
+    { chords: [['1', 1.5], ['5:7', 0.5]], melody: [['1', 0, 0.25, 'Com-'], ['1', 0, 0.25, 'ing'], ['1', 0, 0.25, 'for'], ['1', 0, 0.25, 'to'], ['3', 0, 0.25, 'car-'], ['3', 0, 0.25, 'ry'], ['5', 0, 0.5, 'me']] },
+    { chords: [['5:7', 2]], melody: [['5', 0, 1.5, 'home?'], ['5', 0, 0.5, 'A']] },
+    { chords: [['4', 1], ['1', 1]], melody: [['6', 0, 0.25, 'band'], ['5', 0, 0.25], ['5', 0, 0.5, 'of'], ['3', 0, 0.5, 'an-'], ['2', 0, 0.5, 'gels']] },
+    { chords: [['1', 2]], melody: [['1', 0, 0.25, 'com-'], ['1', 0, 0.25, 'ing'], ['1', 0, 0.25, 'af-'], ['1', 0, 0.25, 'ter'], ['6', -1, 0.25, 'me,'], ['5', -1, 0.75]] },
+    { chords: [['1', 1.5], ['5:7', 0.5]], melody: [['1', 0, 0.25, 'Com-'], ['1', 0, 0.25, 'ing'], ['1', 0, 0.25, 'for'], ['1', 0, 0.25, 'to'], ['3', 0, 0.25, 'car-'], ['3', 0, 0.25, 'ry'], ['2', 0, 0.5, 'me']] },
+    { chords: [['1', 2]], melody: [['1', 0, 2, 'home.']] },
+  ],
+  sections: [{ name: 'Refrain', from: 1, to: 8 }, { name: 'Verse', from: 8, to: 16 }],
+  levels: {
+    easy: ['1', [['1', 1], ['4', 1]], '1', '5', [['4', 1], ['1', 1]], [['1', 1], ['4', 1]], [['1', 1.5], ['5', 0.5]], '1', '1', '1', [['1', 1.5], ['5', 0.5]], '5', [['4', 1], ['1', 1]], '1', [['1', 1.5], ['5', 0.5]], '1'],
+    gospel: ['1:add9', [['1:add9', 1], ['4:maj7', 1]], '1:add9', '2:m7/5', [['4:maj7', 1], ['1:add9', 1]], [['1:add9', 1], ['4:maj7', 1]], [['1:add9', 1.5], ['2:m7/5', 0.5]], '1:add9', '1:add9', '1:add9', [['1:add9', 1.5], ['2:m7/5', 0.5]], '2:m7/5', [['4:maj7', 1], ['1:add9', 1]], '1:add9', [['1:add9', 1.5], ['2:m7/5', 0.5]], '1:69'],
+  },
+  tips: ["Sing the refrain first, then the verse, then the refrain again.", "Feel it slowly, two beats per bar, and let the short notes swing a little.", "Most of it is the 1 chord. The 4 chord comes on \"chariot\" and \"band of angels\"; the 5 chord on \"home\"."],
+};

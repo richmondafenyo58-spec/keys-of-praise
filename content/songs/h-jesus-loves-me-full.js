@@ -1,0 +1,31 @@
+// Jesus Loves Me (full song) — public domain. Words Anna B. Warner, 1860; music JESUS LOVES ME, William B. Bradbury, 1862.
+export default {
+  id: 'h-jesus-loves-me-full', title: "Jesus Loves Me (full song)", category: 'hymn', rights: 'public-domain',
+  credit: "Words Anna B. Warner, 1860; music JESUS LOVES ME, William B. Bradbury, 1862",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (Jesus Loves Me).",
+  key: 'D', time: '4/4', bpm: 92,
+  bars: [
+    { chords: [['1', 4]], melody: [['5', 0, 1, 'Je-'], ['3', 0, 1, 'sus'], ['3', 0, 1, 'loves'], ['2', 0, 1, 'me!']] },
+    { chords: [['1', 4]], melody: [['3', 0, 1, 'this'], ['5', 0, 1, 'I'], ['5', 0, 2, 'know,']] },
+    { chords: [['4', 4]], melody: [['6', 0, 1, 'For'], ['6', 0, 1, 'the'], ['1', 1, 1, 'Bi-'], ['6', 0, 1, 'ble']] },
+    { chords: [['4', 2], ['1', 2]], melody: [['6', 0, 1, 'tells'], ['5', 0, 1, 'me'], ['5', 0, 2, 'so;']] },
+    { chords: [['1', 4]], melody: [['5', 0, 1, 'Lit-'], ['3', 0, 1, 'tle'], ['3', 0, 1, 'ones'], ['2', 0, 1, 'to']] },
+    { chords: [['1', 4]], melody: [['3', 0, 1, 'Him'], ['5', 0, 1, 'be-'], ['5', 0, 2, 'long;']] },
+    { chords: [['4', 2], ['1', 2]], melody: [['6', 0, 1, 'They'], ['6', 0, 1, 'are'], ['5', 0, 1, 'weak,'], ['1', 0, 1, 'but']] },
+    { chords: [['1/5', 2], ['1', 2]], melody: [['3', 0, 1, 'He'], ['2', 0, 1, 'is'], ['1', 0, 2, 'strong.']] },
+    { chords: [['1', 4]], melody: [['5', 0, 2, 'Yes,'], ['3', 0, 1, 'Je-'], ['5', 0, 1, 'sus']] },
+    { chords: [['4', 4]], melody: [['6', 0, 1, 'loves'], ['1', 1, 3, 'me!']] },
+    { chords: [['1', 4]], melody: [['5', 0, 2, 'Yes,'], ['3', 0, 1, 'Je-'], ['1', 0, 1, 'sus']] },
+    { chords: [['1/5', 2], ['5', 2]], melody: [['3', 0, 1, 'loves'], ['2', 0, 3, 'me!']] },
+    { chords: [['1', 4]], melody: [['5', 0, 2, 'Yes,'], ['3', 0, 1, 'Je-'], ['5', 0, 1, 'sus']] },
+    { chords: [['4', 4]], melody: [['6', 0, 1, 'loves'], ['1', 1, 2, 'me!'], ['6', 0, 1, 'The']] },
+    { chords: [['1/5', 4]], melody: [['5', 0, 1, 'Bi-'], ['1', 0, 1, 'ble'], ['3', 0, 1, 'tells'], ['2', 0, 1, 'me']] },
+    { chords: [['1', 4]], melody: [['1', 0, 4, 'so.']] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 8 }, { name: 'Chorus', from: 9, to: 16 }],
+  levels: {
+    easy: ['1', '1', '4', [['4', 2], ['1', 2]], '1', '1', [['4', 2], ['1', 2]], '1', '1', '4', '1', [['1', 2], ['5', 2]], '1', '4', '1', '1'],
+    gospel: ['1:add9', [['1:add9', 3], ['1:7', 1]], '4:maj7', [['4:maj7', 2], ['1:add9', 2]], '1:add9', [['1:add9', 3], ['1:7', 1]], [['4:maj7', 2], ['1:add9', 2]], [['1/5', 2], ['1:add9', 2]], [['1:add9', 3], ['1:7', 1]], '4:maj7', '1:add9', [['1/5', 2], ['2:m7/5', 2]], [['1:add9', 3], ['1:7', 1]], '4:maj7', '1/5', '1:69'],
+  },
+  tips: ["The chorus \"Yes, Jesus loves me\" jumps up to the high 1 on \"me\". Hold it for three beats.", "Only 1, 4 and 5 chords: the best first hymn for a new church pianist.", "Children sing it fast and happy; adults slower and gently."],
+};

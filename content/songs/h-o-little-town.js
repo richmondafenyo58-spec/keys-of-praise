@@ -1,0 +1,32 @@
+// O Little Town of Bethlehem — public domain. Words Phillips Brooks, 1868; music ST. LOUIS, Lewis H. Redner, 1868.
+export default {
+  id: 'h-o-little-town', title: "O Little Town of Bethlehem", category: 'christmas', rights: 'public-domain',
+  credit: "Words Phillips Brooks, 1868; music ST. LOUIS, Lewis H. Redner, 1868",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (O Little Town of Bethlehem, tune St. Louis).",
+  key: 'F', time: '4/4', bpm: 80,
+  pickup: [['3', 0, 1, 'O']],
+  bars: [
+    { chords: [['1', 4]], melody: [['3', 0, 1, 'lit-'], ['3', 0, 1, 'tle'], ['#2', 0, 1, 'town'], ['3', 0, 1, 'of']] },
+    { chords: [['1', 2], ['2:m', 2]], melody: [['5', 0, 1, 'Beth-'], ['4', 0, 1, 'le-'], ['6', -1, 1, 'hem,'], ['2', 0, 1, 'How']] },
+    { chords: [['1/5', 2], ['5:7', 2]], melody: [['1', 0, 1, 'still'], ['7', -1, 0.5, 'we'], ['1', 0, 0.5], ['2', 0, 1, 'see'], ['5', -1, 1, 'thee']] },
+    { chords: [['1', 4]], melody: [['3', 0, 3, 'lie!'], ['3', 0, 1, 'A-']] },
+    { chords: [['1', 2], ['6', 2]], melody: [['3', 0, 1, 'bove'], ['3', 0, 1, 'thy'], ['6', 0, 1, 'deep'], ['5', 0, 1, 'and']] },
+    { chords: [['6:7', 2], ['2:m', 2]], melody: [['5', 0, 1, 'dream-'], ['4', 0, 1, 'less'], ['6', -1, 1, 'sleep'], ['2', 0, 1, 'The']] },
+    { chords: [['1/5', 2], ['3:m', 2]], melody: [['1', 0, 1, 'si-'], ['7', -1, 0.5, 'lent'], ['1', 0, 0.5], ['3', 0, 1.5, 'stars'], ['2', 0, 0.5, 'go']] },
+    { chords: [['1', 4]], melody: [['1', 0, 3, 'by.'], ['3', 0, 1, 'Yet']] },
+    { chords: [['1', 2], ['5:7', 2]], melody: [['3', 0, 1, 'in'], ['3', 0, 1, 'thy'], ['2', 0, 1, 'dark'], ['1', 0, 1, 'streets']] },
+    { chords: [['3', 4]], melody: [['7', -1, 2, 'shin-'], ['7', -1, 1, 'eth'], ['7', -1, 1, 'The']] },
+    { chords: [['6', 2], ['1', 2]], melody: [['6', -1, 1, 'ev-'], ['7', -1, 1, 'er-'], ['1', 0, 1, 'last-'], ['2', 0, 1, 'ing']] },
+    { chords: [['3', 4]], melody: [['3', 0, 3, 'Light;'], ['3', 0, 1, 'The']] },
+    { chords: [['1', 4]], melody: [['3', 0, 1, 'hopes'], ['3', 0, 1, 'and'], ['#2', 0, 1, 'fears'], ['3', 0, 1, 'of']] },
+    { chords: [['1', 2], ['2:m', 2]], melody: [['5', 0, 1, 'all'], ['4', 0, 1, 'the'], ['6', -1, 1, 'years'], ['6', 0, 1, 'Are']] },
+    { chords: [['1/5', 4]], melody: [['5', 0, 1, 'met'], ['1', 0, 1, 'in'], ['3', 0, 1.5, 'thee'], ['2', 0, 0.5, 'to-']] },
+    { chords: [['1', 4]], melody: [['1', 0, 3, 'night.'], ['r', 0, 1]] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 16 }],
+  levels: {
+    easy: ['1', [['1', 2], ['4', 2]], [['1', 2], ['5', 2]], '1', [['1', 2], ['4', 2]], [['1', 2], ['4', 2]], '1', '1', [['1', 2], ['5', 2]], '5', [['4', 2], ['1', 2]], '1', '1', [['1', 2], ['4', 2]], '1', '1'],
+    gospel: ['1:add9', [['1:add9', 2], ['2:m7', 2]], [['1/5', 2], ['2:m7/5', 2]], '1:add9', [['1:add9', 2], ['6:7', 2]], [['6:7', 2], ['2:m7', 2]], [['1/5', 2], ['3:m7', 2]], '1:add9', [['1:add9', 2], ['2:m7/5', 2]], '3:7', [['6:7', 2], ['1:add9', 2]], '3:7', '1:add9', [['1:add9', 2], ['2:m7', 2]], '1/5', '1:69'],
+  },
+  tips: ["Notice the sharp 2 (G# in the key of F) on \"town of\": it is a chromatic passing note, so play it lightly.", "This is a gentle carol. Use the sustain pedal and change it with every new chord.", "Bars 9-11 move to the 3 chord (A major in F): that is the \"special\" chord that makes this line glow."],
+};

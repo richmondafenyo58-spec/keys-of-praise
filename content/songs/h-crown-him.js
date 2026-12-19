@@ -1,0 +1,31 @@
+// Crown Him with Many Crowns — public domain. Words Matthew Bridges, 1851, and Godfrey Thring, 1874; music DIADEMATA, George J. Elvey, 1868.
+export default {
+  id: 'h-crown-him', title: "Crown Him with Many Crowns", category: 'hymn', rights: 'public-domain',
+  credit: "Words Matthew Bridges, 1851, and Godfrey Thring, 1874; music DIADEMATA, George J. Elvey, 1868",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (Crown Him with Many Crowns, tune Diademata).",
+  key: 'Eb', time: '4/4', bpm: 96,
+  bars: [
+    { chords: [['1', 2], ['6:m', 2]], melody: [['1', 0, 1, 'Crown'], ['1', 0, 0.5, 'Him'], ['1', 0, 0.5, 'with'], ['3', 0, 1, 'man-'], ['3', 0, 1, 'y']] },
+    { chords: [['4', 4]], melody: [['6', 0, 3, 'crowns,'], ['6', 0, 1, 'The']] },
+    { chords: [['1/3', 2], ['5:7', 2]], melody: [['5', 0, 1, 'Lamb'], ['1', 0, 1, 'up-'], ['4', 0, 1, 'on'], ['3', 0, 1, 'His']] },
+    { chords: [['5', 4]], melody: [['2', 0, 3, 'throne;'], ['2', 0, 1, 'Hark!']] },
+    { chords: [['1', 2], ['6:m', 2]], melody: [['3', 0, 1, 'how'], ['5', 0, 1, 'the'], ['6', 0, 1, "heav'n-"], ['5', 0, 1, 'ly']] },
+    { chords: [['2', 2], ['5/7', 2]], melody: [['#4', 0, 1, 'an-'], ['3', 0, 0.5, 'them'], ['2', 0, 0.5], ['5', 0, 1, 'drowns'], ['1', 1, 1, 'All']] },
+    { chords: [['5', 2], ['2', 2]], melody: [['7', 0, 1, 'mu-'], ['1', 1, 1, 'sic'], ['6', 0, 1, 'but'], ['6', 0, 1, 'its']] },
+    { chords: [['5', 4]], melody: [['5', 0, 3, 'own!'], ['5', 0, 1, 'A-']] },
+    { chords: [['1/3', 2], ['5:7', 2]], melody: [['5', 0, 1, 'wake,'], ['3', 0, 1, 'my'], ['2', 0, 1, 'soul,'], ['1', 0, 1, 'and']] },
+    { chords: [['4', 4]], melody: [['6', 0, 3, 'sing'], ['6', 0, 1, 'Of']] },
+    { chords: [['2', 2], ['1/3', 2]], melody: [['6', 0, 1, 'Him'], ['#4', 0, 1, 'who'], ['3', 0, 1, 'died'], ['2', 0, 1, 'for']] },
+    { chords: [['5', 4]], melody: [['7', 0, 3, 'thee,'], ['7', 0, 1, 'And']] },
+    { chords: [['1/3', 2], ['4', 2]], melody: [['1', 1, 1.5, 'hail'], ['7', 0, 0.5, 'Him'], ['6', 0, 1, 'as'], ['5', 0, 1, 'thy']] },
+    { chords: [['2:m', 2], ['1', 2]], melody: [['4', 0, 1, 'match-'], ['2', 0, 1, 'less'], ['3', 0, 1, 'King'], ['5', 0, 1, 'Through']] },
+    { chords: [['4', 2], ['5', 2]], melody: [['4', 0, 1, 'all'], ['3', 0, 1, 'e-'], ['2', 0, 1, 'ter-'], ['2', 0, 1, 'ni-']] },
+    { chords: [['1', 4]], melody: [['1', 0, 4, 'ty.']] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 16 }],
+  levels: {
+    easy: ['1', '4', [['1', 2], ['5', 2]], '5', [['1', 2], ['4', 2]], '5', [['5', 2], ['4', 2]], '5', [['1', 2], ['5', 2]], '4', [['4', 2], ['1', 2]], '5', [['1', 2], ['4', 2]], [['4', 2], ['1', 2]], [['4', 2], ['5', 2]], '1'],
+    gospel: [[['1:add9', 2], ['6:m7', 2]], '4:maj7', [['1/3', 2], ['2:m7/5', 2]], '2:m7/5', [['1:add9', 2], ['6:m7', 2]], [['2:7', 2], ['5/7', 2]], [['5:7', 2], ['2:7', 2]], '2:m7/5', [['1/3', 2], ['2:m7/5', 2]], '4:maj7', [['2:7', 2], ['1/3', 2]], '5:7', [['1/3', 2], ['4:maj7', 1], ['6:7', 1]], [['2:m7', 2], ['1:add9', 1], ['1:7', 1]], [['4:maj7', 2], ['2:m7/5', 2]], '1:69'],
+  },
+  tips: ["A strong, majestic hymn. Play firm chords on every beat.", "Bar 6 has a sharp 4 (A natural in E-flat): it belongs to the 2 chord played major, which leads to 5.", "The melody climbs to its highest note on \"hail Him as thy matchless King\". Build up to it."],
+};

@@ -1,0 +1,32 @@
+// Away in a Manger — public domain. Words anonymous (Little Children’s Book, 1885); music CRADLE SONG, William J. Kirkpatrick, 1895.
+export default {
+  id: 'h-away-in-a-manger', title: "Away in a Manger", category: 'christmas', rights: 'public-domain',
+  credit: "Words anonymous (Little Children’s Book, 1885); music CRADLE SONG, William J. Kirkpatrick, 1895",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (Away in a Manger, tune Cradle Song by William J. Kirkpatrick).",
+  key: 'F', time: '3/4', bpm: 88,
+  pickup: [['5', -1, 1, 'A-']],
+  bars: [
+    { chords: [['1', 3]], melody: [['1', 0, 1, 'way'], ['1', 0, 1, 'in'], ['2', 0, 0.5, 'a'], ['3', 0, 0.5]] },
+    { chords: [['1', 3]], melody: [['1', 0, 1, 'man-'], ['1', 0, 1, 'ger,'], ['3', 0, 0.5, 'no'], ['4', 0, 0.5]] },
+    { chords: [['1', 2], ['4', 1]], melody: [['5', 0, 1, 'crib'], ['5', 0, 1, 'for'], ['6', 0, 1, 'a']] },
+    { chords: [['4', 2], ['5:7', 1]], melody: [['4', 0, 2, 'bed,'], ['2', 0, 0.5, 'The'], ['3', 0, 0.5]] },
+    { chords: [['4', 2], ['5', 1]], melody: [['4', 0, 1, 'lit-'], ['4', 0, 1, 'tle'], ['5', 0, 1, 'Lord']] },
+    { chords: [['1', 3]], melody: [['3', 0, 1, 'Je-'], ['3', 0, 1, 'sus'], ['1', 0, 0.5, 'laid'], ['3', 0, 0.5]] },
+    { chords: [['2:m7', 3]], melody: [['2', 0, 1, 'down'], ['6', -1, 1, 'His'], ['1', 0, 1, 'sweet']] },
+    { chords: [['5:7', 2], ['1', 1]], melody: [['7', -1, 2, 'head.'], ['5', -1, 1, 'The']] },
+    { chords: [['1', 3]], melody: [['1', 0, 1, 'stars'], ['1', 0, 1, 'in'], ['2', 0, 0.5, 'the'], ['3', 0, 0.5]] },
+    { chords: [['1', 3]], melody: [['1', 0, 1, 'bright'], ['1', 0, 1, 'sky'], ['3', 0, 0.5, 'looked'], ['4', 0, 0.5]] },
+    { chords: [['1', 2], ['4', 1]], melody: [['5', 0, 1, 'down'], ['5', 0, 1, 'where'], ['6', 0, 1, 'He']] },
+    { chords: [['4', 2], ['5:7', 1]], melody: [['4', 0, 2, 'lay,'], ['2', 0, 0.5, 'The'], ['3', 0, 0.5]] },
+    { chords: [['4', 2], ['5', 1]], melody: [['4', 0, 1, 'lit-'], ['4', 0, 1, 'tle'], ['5', 0, 1, 'Lord']] },
+    { chords: [['1', 3]], melody: [['3', 0, 1, 'Je-'], ['3', 0, 1, 'sus,'], ['1', 0, 0.5, 'a-'], ['3', 0, 0.5]] },
+    { chords: [['2:m7', 2], ['5:7', 1]], melody: [['2', 0, 1, 'sleep'], ['6', -1, 1, 'on'], ['7', -1, 1, 'the']] },
+    { chords: [['1', 3]], melody: [['1', 0, 2, 'hay.'], ['r', 0, 1]] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 16 }],
+  levels: {
+    easy: ['1', '1', [['1', 2], ['4', 1]], [['4', 2], ['5', 1]], [['4', 2], ['5', 1]], '1', '5', [['5', 2], ['1', 1]], '1', '1', [['1', 2], ['4', 1]], [['4', 2], ['5', 1]], [['4', 2], ['5', 1]], '1', '5', '1'],
+    gospel: ['1:add9', '1:add9', [['1:add9', 2], ['4:maj7', 1]], [['4:maj7', 2], ['2:m7/5', 1]], [['4:maj7', 2], ['2:m7/5', 1]], '1:add9', '2:m7', [['5:7', 2], ['1:add9', 1]], '1:add9', '1:add9', [['1:add9', 2], ['4:maj7', 1]], [['4:maj7', 2], ['2:m7/5', 1]], [['4:maj7', 2], ['2:m7/5', 1]], '1:add9', [['2:m7', 2], ['5:7', 1]], '1:69'],
+  },
+  tips: ["This is the Kirkpatrick tune (the one most Ghana churches and schools sing). It is a lullaby: rock gently in 3.", "Left hand: play the bass note on beat 1 and the chord softly on beats 2 and 3 (\"oom-pah-pah\").", "The two eighth notes on \"a\", \"no\" and \"the\" are one syllable sliding over two notes. Keep them smooth."],
+};

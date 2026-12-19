@@ -1,0 +1,32 @@
+// What Child Is This? — public domain. Words William Chatterton Dix, 1865; music GREENSLEEVES, 16th-century English tune.
+export default {
+  id: 'h-what-child-is-this', title: "What Child Is This?", category: 'christmas', rights: 'public-domain',
+  credit: "Words William Chatterton Dix, 1865; music GREENSLEEVES, 16th-century English tune",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (What Child Is This?, tune Greensleeves).",
+  key: 'G', time: '6/8', bpm: 60,
+  pickup: [['6', -1, 0.5, 'What']],
+  bars: [
+    { chords: [['6:m', 1.5], ['1', 1.5]], melody: [['1', 0, 1, 'Child'], ['2', 0, 0.5, 'is'], ['3', 0, 0.75, 'this,'], ['4', 0, 0.25], ['3', 0, 0.5, 'who,']] },
+    { chords: [['5', 3]], melody: [['2', 0, 1, 'laid'], ['7', -1, 0.5, 'to'], ['5', -1, 0.75, 'rest'], ['6', -1, 0.25], ['7', -1, 0.5, 'On']] },
+    { chords: [['6:m', 1.5], ['2:m', 1.5]], melody: [['1', 0, 1, 'Ma-'], ['6', -1, 0.5, "ry's"], ['6', -1, 0.75, 'lap'], ['#5', -1, 0.25], ['6', -1, 0.5, 'is']] },
+    { chords: [['3:m', 1.5], ['3', 1.5]], melody: [['7', -1, 1, 'sleep-'], ['5', -1, 0.5], ['3', -1, 1, 'ing?'], ['6', -1, 0.5, 'Whom']] },
+    { chords: [['6:m', 1.5], ['1', 1.5]], melody: [['1', 0, 1, 'an-'], ['2', 0, 0.5, 'gels'], ['3', 0, 0.75, 'greet'], ['4', 0, 0.25], ['3', 0, 0.5, 'with']] },
+    { chords: [['5', 3]], melody: [['2', 0, 1, 'an-'], ['7', -1, 0.5, 'thems'], ['5', -1, 0.75, 'sweet,'], ['6', -1, 0.25], ['7', -1, 0.5, 'While']] },
+    { chords: [['6:m', 1.5], ['3', 1.5]], melody: [['1', 0, 0.75, 'shep-'], ['7', -1, 0.25], ['6', -1, 0.5, 'herds'], ['#5', -1, 0.75, 'watch'], ['#4', -1, 0.25], ['#5', -1, 0.5, 'are']] },
+    { chords: [['6:m', 3]], melody: [['6', -1, 1.5, 'keep-'], ['6', -1, 1.5, 'ing?']] },
+    { chords: [['3:m', 1.5], ['1', 1.5]], melody: [['5', 0, 1.5, 'This,'], ['5', 0, 0.75, 'this'], ['#4', 0, 0.25], ['3', 0, 0.5, 'is']] },
+    { chords: [['5', 3]], melody: [['2', 0, 1, 'Christ'], ['7', -1, 0.5, 'the'], ['5', -1, 0.75, 'King,'], ['6', -1, 0.25], ['7', -1, 0.5, 'Whom']] },
+    { chords: [['6:m', 1.5], ['2:m', 1.5]], melody: [['1', 0, 1, 'shep-'], ['6', -1, 0.5, 'herds'], ['6', -1, 0.75, 'guard'], ['#5', -1, 0.25], ['6', -1, 0.5, 'and']] },
+    { chords: [['3', 3]], melody: [['7', -1, 1, 'an-'], ['#5', -1, 0.5, 'gels'], ['3', -1, 1.5, 'sing;']] },
+    { chords: [['3:m', 1.5], ['1', 1.5]], melody: [['5', 0, 1.5, 'Haste,'], ['5', 0, 0.75, 'haste,'], ['4', 0, 0.25], ['3', 0, 0.5, 'to']] },
+    { chords: [['5', 3]], melody: [['2', 0, 1, 'bring'], ['7', -1, 0.5, 'Him'], ['5', -1, 0.75, 'laud,'], ['6', -1, 0.25], ['7', -1, 0.5, 'The']] },
+    { chords: [['6:m', 1.5], ['3', 1.5]], melody: [['1', 0, 0.75, 'Babe,'], ['7', -1, 0.25], ['6', -1, 0.5, 'the'], ['#5', -1, 0.75, 'Son'], ['#4', -1, 0.25], ['#5', -1, 0.5, 'of']] },
+    { chords: [['6:m', 3]], melody: [['6', -1, 1.5, 'Ma-'], ['6', -1, 1.5, 'ry.']] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 8 }, { name: 'Refrain', from: 9, to: 16 }],
+  levels: {
+    easy: [[['6:m', 1.5], ['1', 1.5]], '5', [['6:m', 1.5], ['2:m', 1.5]], '3', [['6:m', 1.5], ['1', 1.5]], '5', [['6:m', 1.5], ['3', 1.5]], '6:m', [['3', 1.5], ['1', 1.5]], '5', [['6:m', 1.5], ['2:m', 1.5]], '3', [['3', 1.5], ['1', 1.5]], '5', [['6:m', 1.5], ['3', 1.5]], '6:m'],
+    gospel: [[['6:m7', 1.5], ['1:add9', 1.5]], '2:m7/5', [['6:m7', 1.5], ['2:m7', 1.5]], [['3:m7', 1.5], ['3:7', 1.5]], [['6:m7', 1.5], ['1:add9', 1.5]], '2:m7/5', [['6:m7', 1.5], ['3:7', 1.5]], '6:m7', [['3:m7', 1.5], ['1:add9', 1.5]], '2:m7/5', [['6:m7', 1.5], ['2:m7', 1.5]], '3:7', [['3:m7', 1.5], ['1:add9', 1.5]], '2:m7/5', [['6:m7', 1.5], ['3:7', 1.5]], '6:m7'],
+  },
+  tips: ["Greensleeves is in E minor (written here with the one-sharp key signature, so its home chord is 6m).", "Feel it in two slow beats per bar (6/8): ONE-and-a TWO-and-a.", "The 3 chord (B major in E minor) is the strong chord before each line ends. It contains the sharp 5 (D#)."],
+};

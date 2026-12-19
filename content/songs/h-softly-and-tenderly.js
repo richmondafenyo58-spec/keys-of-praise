@@ -1,0 +1,31 @@
+// Softly and Tenderly Jesus Is Calling — public domain. Words and music Will L. Thompson, 1880.
+export default {
+  id: 'h-softly-and-tenderly', title: "Softly and Tenderly Jesus Is Calling", category: 'hymn', rights: 'public-domain',
+  credit: "Words and music Will L. Thompson, 1880",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (Softly and Tenderly Jesus Is Calling). Melody taken from the score; written here in G (the hymn book uses A-flat).",
+  key: 'G', time: '6/8', bpm: 66,
+  bars: [
+    { chords: [['1', 3]], melody: [['3', 0, 0.75, 'Soft-'], ['2', 0, 0.25, 'ly'], ['1', 0, 0.5, 'and'], ['1', 0, 0.5, 'ten-'], ['7', -1, 0.5, 'der-'], ['1', 0, 0.5, 'ly']] },
+    { chords: [['2:m7', 1.5], ['1', 1.5]], melody: [['2', 0, 0.5, 'Je-'], ['1', 0, 0.5, 'sus'], ['6', -1, 0.5, 'is'], ['6', -1, 0.5, 'call-'], ['5', -1, 1, 'ing,']] },
+    { chords: [['1', 3]], melody: [['1', 0, 0.5, 'Call-'], ['1', 0, 0.5, 'ing'], ['1', 0, 0.5, 'for'], ['3', 0, 0.75, 'you'], ['2', 0, 0.25, 'and'], ['1', 0, 0.5, 'for']] },
+    { chords: [['5:7', 3]], melody: [['2', 0, 3, 'me;']] },
+    { chords: [['1', 3]], melody: [['3', 0, 0.75, 'See,'], ['2', 0, 0.25, 'on'], ['1', 0, 0.5, 'the'], ['1', 0, 0.5, 'por-'], ['7', -1, 0.5, 'tals'], ['1', 0, 0.5, "He's"]] },
+    { chords: [['2:m7', 1.5], ['1', 1.5]], melody: [['2', 0, 0.5, 'wait-'], ['1', 0, 0.5, 'ing'], ['6', -1, 0.5, 'and'], ['6', -1, 0.5, 'watch-'], ['5', -1, 1, 'ing,']] },
+    { chords: [['1', 1], ['4', 0.5], ['1', 1.5]], melody: [['1', 0, 0.5, 'Watch-'], ['1', 0, 0.5, 'ing'], ['4', 0, 0.5, 'for'], ['3', 0, 0.75, 'you'], ['1', 0, 0.25, 'and'], ['2', 0, 0.5, 'for']] },
+    { chords: [['1', 3]], melody: [['1', 0, 2.5, 'me.'], ['5', -1, 0.5, 'Come']] },
+    { chords: [['5', 3]], melody: [['2', 0, 2.5, 'home,'], ['3', 0, 0.5, 'come']] },
+    { chords: [['1', 3]], melody: [['1', 0, 1, 'home,'], ['2', 0, 0.5], ['3', 0, 1.5]] },
+    { chords: [['5', 1.5], ['2:7', 1.5]], melody: [['2', 0, 0.5, 'You'], ['2', 0, 0.5, 'who'], ['2', 0, 0.5, 'are'], ['3', 0, 0.25, 'wea-'], ['3', 0, 0.75, 'ry,'], ['#4', 0, 0.5, 'come']] },
+    { chords: [['5:7', 3]], melody: [['5', 0, 1, 'home;'], ['#4', 0, 0.75], ['4', 0, 0.75], ['r', 0, 0.5]] },
+    { chords: [['1', 3]], melody: [['3', 0, 0.75, 'Ear-'], ['2', 0, 0.25, 'nest-'], ['1', 0, 0.5, 'ly,'], ['1', 0, 0.5, 'ten-'], ['7', -1, 0.5, 'der-'], ['1', 0, 0.5, 'ly,']] },
+    { chords: [['2:m7', 1.5], ['1', 1.5]], melody: [['2', 0, 0.5, 'Je-'], ['1', 0, 0.5, 'sus'], ['6', -1, 0.5, 'is'], ['6', -1, 0.5, 'call-'], ['5', -1, 1, 'ing,']] },
+    { chords: [['1', 1], ['4', 0.5], ['1', 1.5]], melody: [['1', 0, 0.5, 'Call-'], ['1', 0, 0.5, 'ing,'], ['4', 0, 0.5, 'O'], ['3', 0, 0.75, 'sin-'], ['1', 0, 0.25, 'ner,'], ['2', 0, 0.5, 'come']] },
+    { chords: [['1', 3]], melody: [['1', 0, 3, 'home!']] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 8 }, { name: 'Refrain', from: 8, to: 16 }],
+  levels: {
+    easy: ['1', [['5', 1.5], ['4', 1.5]], '1', '5', '1', [['5', 1.5], ['4', 1.5]], [['1', 1], ['4', 0.5], ['1', 1.5]], '1', '5', '1', '5', '5', '1', [['5', 1.5], ['4', 1.5]], [['1', 1], ['4', 0.5], ['1', 1.5]], '1'],
+    gospel: ['1:add9', [['2:m7', 1.5], ['1:6', 1.5]], '1:add9', '2:m7/5', '1:add9', [['2:m7', 1.5], ['1:6', 1.5]], [['1:add9', 1], ['4:maj7', 0.5], ['1:add9', 1.5]], [['1:add9', 2], ['4/5', 1]], '2:m7/5', '1:add9', [['2:m7/5', 1.5], ['2:7', 1.5]], '2:m7/5', '1:add9', [['2:m7', 1.5], ['1:6', 1.5]], [['1:add9', 1], ['4:maj7', 0.5], ['1:add9', 1.5]], '1:69'],
+  },
+  tips: ["6/8 time: feel two slow beats in each bar, like a gentle rocking.", "The refrain \"Come home, come home\" is an invitation song in many churches: play it softly and slow down at the end.", "Hold the last notes of \"come home\" (the pause) before \"Earnestly, tenderly\"."],
+};

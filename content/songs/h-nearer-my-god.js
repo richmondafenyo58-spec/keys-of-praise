@@ -1,0 +1,31 @@
+// Nearer, My God, to Thee — public domain. Words Sarah F. Adams, 1841; music BETHANY, Lowell Mason, 1856.
+export default {
+  id: 'h-nearer-my-god', title: "Nearer, My God, to Thee", category: 'hymn', rights: 'public-domain',
+  credit: "Words Sarah F. Adams, 1841; music BETHANY, Lowell Mason, 1856",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (Nearer, My God, to Thee, tune Bethany).",
+  key: 'F', time: '4/4', bpm: 72,
+  bars: [
+    { chords: [['1', 2], ['5:7', 2]], melody: [['3', 0, 2, 'Near-'], ['2', 0, 1, 'er,'], ['1', 0, 1, 'my']] },
+    { chords: [['4', 4]], melody: [['1', 0, 1.5, 'God,'], ['6', -1, 0.5, 'to'], ['6', -1, 2, 'Thee,']] },
+    { chords: [['1', 2], ['1/3', 2]], melody: [['5', -1, 2, 'Near-'], ['1', 0, 1, 'er'], ['3', 0, 1, 'to']] },
+    { chords: [['5', 4]], melody: [['2', 0, 4, 'Thee!']] },
+    { chords: [['1', 2], ['5:7', 2]], melody: [['3', 0, 2, "E'en"], ['2', 0, 1, 'though'], ['1', 0, 1, 'it']] },
+    { chords: [['4', 4]], melody: [['1', 0, 1.5, 'be'], ['6', -1, 0.5, 'a'], ['6', -1, 2, 'cross']] },
+    { chords: [['1/5', 2], ['5', 2]], melody: [['5', -1, 1, 'That'], ['1', 0, 1, 'rais-'], ['7', -1, 1, 'eth'], ['2', 0, 1]] },
+    { chords: [['1', 4]], melody: [['1', 0, 4, 'me,']] },
+    { chords: [['1', 2], ['4', 2]], melody: [['5', 0, 2, 'Still'], ['6', 0, 1, 'all'], ['5', 0, 1, 'my']] },
+    { chords: [['1', 4]], melody: [['5', 0, 1.5, 'song'], ['3', 0, 0.5, 'shall'], ['5', 0, 2, 'be,']] },
+    { chords: [['1', 2], ['4', 2]], melody: [['5', 0, 2, 'Near-'], ['6', 0, 1, 'er,'], ['5', 0, 1, 'my']] },
+    { chords: [['5/7', 2], ['5', 2]], melody: [['5', 0, 1.5, 'God,'], ['3', 0, 0.5, 'to'], ['2', 0, 2, 'Thee;']] },
+    { chords: [['1', 2], ['5:7', 2]], melody: [['3', 0, 2, 'Near-'], ['2', 0, 1, 'er,'], ['1', 0, 1, 'my']] },
+    { chords: [['4', 4]], melody: [['1', 0, 1.5, 'God,'], ['6', -1, 0.5, 'to'], ['6', -1, 2, 'Thee,']] },
+    { chords: [['1/5', 2], ['5', 2]], melody: [['5', -1, 1, 'Near-'], ['1', 0, 1, 'er'], ['7', -1, 1, 'to'], ['2', 0, 1]] },
+    { chords: [['1', 4]], melody: [['1', 0, 4, 'Thee!']] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 8 }, { name: 'Refrain', from: 9, to: 16 }],
+  levels: {
+    easy: [[['1', 2], ['5', 2]], '4', '1', '5', [['1', 2], ['5', 2]], '4', [['1', 2], ['5', 2]], '1', [['1', 2], ['4', 2]], '1', [['1', 2], ['4', 2]], '5', [['1', 2], ['5', 2]], '4', [['1', 2], ['5', 2]], '1'],
+    gospel: [[['1:add9', 2], ['2:m7/5', 2]], '4:maj7', [['1:add9', 2], ['1/3', 2]], '2:m7/5', [['1:add9', 2], ['2:m7/5', 2]], '4:maj7', [['1/5', 2], ['5:7', 2]], '1:add9', [['1:add9', 2], ['4:maj7', 1], ['5:7', 1]], '1:add9', [['1:add9', 2], ['4:maj7', 2]], [['5/7', 2], ['2:m7/5', 2]], [['1:add9', 2], ['2:m7/5', 2]], '4:maj7', [['1/5', 2], ['5:7', 2]], '1:69'],
+  },
+  tips: ["Slow and tender. The hymn uses only 1, 4, 5 and 6m: a good one for new church pianists.", "Bars 9-12 stay high on the 5 of the scale: keep them smooth and quiet, then sing out in bar 13."],
+};

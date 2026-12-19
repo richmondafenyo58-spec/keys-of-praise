@@ -1,0 +1,31 @@
+// Leaning on the Everlasting Arms — public domain. Words Elisha A. Hoffman, 1887; music SHOWALTER, Anthony J. Showalter, 1887.
+export default {
+  id: 'h-leaning-on-the-arms', title: "Leaning on the Everlasting Arms", category: 'hymn', rights: 'public-domain',
+  credit: "Words Elisha A. Hoffman, 1887; music SHOWALTER, Anthony J. Showalter, 1887",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (Leaning on the Everlasting Arms, tune Showalter).",
+  key: 'G', time: '4/4', bpm: 100,
+  bars: [
+    { chords: [['1', 4]], melody: [['3', 0, 1, 'What'], ['3', 0, 1, 'a'], ['3', 0, 0.75, 'fel-'], ['2', 0, 0.25, 'low-'], ['1', 0, 1, 'ship,']] },
+    { chords: [['2:m', 4]], melody: [['2', 0, 1, 'what'], ['2', 0, 1, 'a'], ['2', 0, 0.75, 'joy'], ['1', 0, 0.25, 'di-'], ['6', -1, 1, 'vine,']] },
+    { chords: [['1', 4]], melody: [['5', -1, 1, 'Lean-'], ['5', -1, 1, 'ing'], ['1', 0, 0.75, 'on'], ['7', -1, 0.25, 'the'], ['1', 0, 0.75, 'ev-'], ['2', 0, 0.25, 'er-']] },
+    { chords: [['1', 2], ['5', 2]], melody: [['3', 0, 1, 'last-'], ['3', 0, 1, 'ing'], ['2', 0, 2, 'arms;']] },
+    { chords: [['1', 4]], melody: [['3', 0, 1, 'What'], ['3', 0, 1, 'a'], ['3', 0, 0.75, 'bless-'], ['2', 0, 0.25, 'ed-'], ['1', 0, 1, 'ness,']] },
+    { chords: [['2:m', 4]], melody: [['2', 0, 1, 'what'], ['2', 0, 1, 'a'], ['2', 0, 0.75, 'peace'], ['1', 0, 0.25, 'is'], ['6', -1, 1, 'mine,']] },
+    { chords: [['1/5', 4]], melody: [['5', -1, 1, 'Lean-'], ['5', -1, 1, 'ing'], ['1', 0, 0.75, 'on'], ['7', -1, 0.25, 'the'], ['1', 0, 0.75, 'ev-'], ['2', 0, 0.25, 'er-']] },
+    { chords: [['1/5', 2], ['1', 2]], melody: [['3', 0, 1, 'last-'], ['2', 0, 1, 'ing'], ['1', 0, 2, 'arms.']] },
+    { chords: [['1', 4]], melody: [['3', 0, 2, 'Lean-'], ['1', 0, 2, 'ing,']] },
+    { chords: [['4', 4]], melody: [['1', 0, 2, 'lean-'], ['6', -1, 2, 'ing,']] },
+    { chords: [['1', 2], ['1/3', 2]], melody: [['5', -1, 1, 'Safe'], ['1', 0, 0.75, 'and'], ['7', -1, 0.25, 'se-'], ['1', 0, 1, 'cure'], ['2', 0, 1, 'from']] },
+    { chords: [['1', 2], ['5', 2]], melody: [['3', 0, 1, 'all'], ['3', 0, 1, 'a-'], ['2', 0, 2, 'larms;']] },
+    { chords: [['1', 4]], melody: [['3', 0, 2, 'Lean-'], ['1', 0, 2, 'ing,']] },
+    { chords: [['4', 4]], melody: [['1', 0, 2, 'lean-'], ['6', -1, 2, 'ing,']] },
+    { chords: [['1/5', 4]], melody: [['5', -1, 1, 'Lean-'], ['5', -1, 1, 'ing'], ['1', 0, 0.75, 'on'], ['7', -1, 0.25, 'the'], ['1', 0, 0.75, 'ev-'], ['2', 0, 0.25, 'er-']] },
+    { chords: [['1/5', 2], ['1', 2]], melody: [['3', 0, 1, 'last-'], ['2', 0, 1, 'ing'], ['1', 0, 2, 'arms.']] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 8 }, { name: 'Refrain', from: 9, to: 16 }],
+  levels: {
+    easy: ['1', '5', '1', [['1', 2], ['5', 2]], '1', '5', '1', '1', '1', '4', '1', [['1', 2], ['5', 2]], '1', '4', '1', '1'],
+    gospel: ['1:add9', '2:m7', '1:add9', [['1:add9', 2], ['2:m7/5', 2]], '1:add9', '2:m7', '1/5', [['1/5', 2], ['1:add9', 2]], [['1:add9', 3], ['1:7', 1]], '4:maj7', [['1:add9', 2], ['1/3', 2]], [['1:add9', 2], ['2:m7/5', 2]], [['1:add9', 3], ['1:7', 1]], '4:maj7', '1/5', [['1/5', 2], ['1:69', 2]]],
+  },
+  tips: ["The dotted rhythm (fel-low-SHIP) is the heart of this song. Keep it crisp.", "In the refrain the men often sing \"leaning on Jesus\" under the long notes: fill those with the left hand.", "Written in A-flat in the hymn book; G is easier to learn."],
+};

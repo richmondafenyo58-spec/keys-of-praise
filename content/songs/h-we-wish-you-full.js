@@ -1,0 +1,32 @@
+// We Wish You a Merry Christmas (full song) — public domain. Traditional English carol (West Country).
+export default {
+  id: 'h-we-wish-you-full', title: "We Wish You a Merry Christmas (full song)", category: 'christmas', rights: 'public-domain',
+  credit: "Traditional English carol (West Country)",
+  source: "Traditional melody as printed in public-domain carol books; first half matches the app’s we-wish-you.js lesson.",
+  key: 'G', time: '3/4', bpm: 132,
+  pickup: [['5', -1, 1, 'We']],
+  bars: [
+    { chords: [['1', 3]], melody: [['1', 0, 1, 'wish'], ['1', 0, 0.5, 'you'], ['2', 0, 0.5, 'a'], ['1', 0, 0.5, 'mer-'], ['7', -1, 0.5, 'ry']] },
+    { chords: [['4', 3]], melody: [['6', -1, 1, 'Christ-'], ['6', -1, 1, 'mas,'], ['6', -1, 1, 'we']] },
+    { chords: [['2:7', 3]], melody: [['2', 0, 1, 'wish'], ['2', 0, 0.5, 'you'], ['3', 0, 0.5, 'a'], ['2', 0, 0.5, 'mer-'], ['1', 0, 0.5, 'ry']] },
+    { chords: [['5', 3]], melody: [['7', -1, 1, 'Christ-'], ['5', -1, 1, 'mas,'], ['5', -1, 1, 'we']] },
+    { chords: [['3:7', 3]], melody: [['3', 0, 1, 'wish'], ['3', 0, 0.5, 'you'], ['4', 0, 0.5, 'a'], ['3', 0, 0.5, 'mer-'], ['2', 0, 0.5, 'ry']] },
+    { chords: [['6:m', 3]], melody: [['1', 0, 1, 'Christ-'], ['6', -1, 1, 'mas'], ['5', -1, 0.5, 'and'], ['5', -1, 0.5, 'a']] },
+    { chords: [['4', 1], ['5:7', 2]], melody: [['6', -1, 1, 'hap-'], ['2', 0, 1, 'py'], ['7', -1, 1, 'New']] },
+    { chords: [['1', 3]], melody: [['1', 0, 2, 'Year.'], ['5', -1, 1, 'Good']] },
+    { chords: [['1', 3]], melody: [['1', 0, 1, 'tid-'], ['1', 0, 1, 'ings'], ['1', 0, 1, 'we']] },
+    { chords: [['5', 3]], melody: [['7', -1, 2, 'bring'], ['7', -1, 1, 'to']] },
+    { chords: [['1', 1], ['5/7', 1], ['6:m', 1]], melody: [['1', 0, 1, 'you'], ['7', -1, 1, 'and'], ['6', -1, 1, 'your']] },
+    { chords: [['5', 3]], melody: [['5', -1, 2, 'kin;'], ['2', 0, 1, 'Good']] },
+    { chords: [['1', 3]], melody: [['3', 0, 1, 'tid-'], ['2', 0, 1, 'ings'], ['1', 0, 1, 'for']] },
+    { chords: [['1', 3]], melody: [['5', 0, 1, 'Christ-'], ['5', -1, 1, 'mas'], ['5', -1, 0.5, 'and'], ['5', -1, 0.5, 'a']] },
+    { chords: [['4', 1], ['5:7', 2]], melody: [['6', -1, 1, 'hap-'], ['2', 0, 1, 'py'], ['7', -1, 1, 'New']] },
+    { chords: [['1', 3]], melody: [['1', 0, 3, 'Year.']] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 8 }, { name: 'Refrain', from: 8, to: 16 }],
+  levels: {
+    easy: ['1', '4', '5', '5', '1', '1', [['4', 1], ['5', 2]], '1', '1', '5', [['1', 1], ['5', 1], ['4', 1]], '5', '1', '1', [['4', 1], ['5', 2]], '1'],
+    gospel: [[['1:add9', 2], ['1:7', 1]], '4:maj7', '2:7', '5:7', '3:7', '6:m7', [['4:maj7', 1], ['2:m7/5', 2]], '1:add9', [['1:add9', 2], ['4/5', 1]], '5:7', [['1:add9', 1], ['5/7', 1], ['6:m7', 1]], '2:m7/5', '1:add9', [['1:add9', 2], ['1:7', 1]], [['4:maj7', 1], ['2:m7/5', 2]], '1:69'],
+  },
+  tips: ["All the verses (\"Oh, bring us a figgy pudding\", \"We won't go until we get some\") use the same melody as the first line.", "The second half (\"Good tidings\") starts on the 1 and gently falls to the 5 below: play it more softly, then build to \"happy New Year\".", "The first half is a chain of chords that pull to each other: 2⁷ to 5, 3⁷ to 6m."],
+};

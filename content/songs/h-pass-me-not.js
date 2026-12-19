@@ -1,0 +1,31 @@
+// Pass Me Not, O Gentle Savior — public domain. Words Fanny J. Crosby, 1868; music PASS ME NOT, William H. Doane, 1870.
+export default {
+  id: 'h-pass-me-not', title: "Pass Me Not, O Gentle Savior", category: 'hymn', rights: 'public-domain',
+  credit: "Words Fanny J. Crosby, 1868; music PASS ME NOT, William H. Doane, 1870",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (Pass Me Not, O Gentle Savior).",
+  key: 'Bb', time: '4/4', bpm: 80,
+  bars: [
+    { chords: [['1', 2], ['4', 2]], melody: [['3', 0, 1.5, 'Pass'], ['2', 0, 0.5, 'me'], ['1', 0, 0.75, 'not,'], ['7', -1, 0.25, 'O'], ['1', 0, 0.75, 'gen-'], ['6', -1, 0.25, 'tle']] },
+    { chords: [['1', 4]], melody: [['5', -1, 2, 'Sav-'], ['1', 0, 2, 'ior,']] },
+    { chords: [['5:7', 2], ['1/5', 2]], melody: [['2', 0, 1.5, 'Hear'], ['2', 0, 0.5, 'my'], ['1', 0, 1, 'hum-'], ['2', 0, 1, 'ble']] },
+    { chords: [['1', 4]], melody: [['3', 0, 4, 'cry;']] },
+    { chords: [['1', 2], ['4', 2]], melody: [['3', 0, 1.5, 'While'], ['2', 0, 0.5, 'on'], ['1', 0, 0.75, 'oth-'], ['7', -1, 0.25, 'ers'], ['1', 0, 0.75, 'Thou'], ['6', -1, 0.25, 'art']] },
+    { chords: [['1', 4]], melody: [['5', -1, 2, 'call-'], ['1', 0, 2, 'ing,']] },
+    { chords: [['5:7', 2], ['1/5', 2]], melody: [['2', 0, 1.5, 'Do'], ['1', 0, 0.5, 'not'], ['3', 0, 1, 'pass'], ['2', 0, 1, 'me']] },
+    { chords: [['1', 4]], melody: [['1', 0, 4, 'by.']] },
+    { chords: [['1', 4]], melody: [['5', 0, 2, 'Sav-'], ['3', 0, 2, 'ior,']] },
+    { chords: [['2:m', 2], ['4', 2]], melody: [['2', 0, 1.5, 'Sav-'], ['1', 0, 0.5, 'ior,'], ['6', -1, 2]] },
+    { chords: [['1', 4]], melody: [['5', -1, 1, 'Hear'], ['1', 0, 1, 'my'], ['3', 0, 1, 'hum-'], ['1', 0, 1, 'ble']] },
+    { chords: [['5', 4]], melody: [['2', 0, 4, 'cry;']] },
+    { chords: [['1', 2], ['4', 2]], melody: [['3', 0, 1.5, 'While'], ['2', 0, 0.5, 'on'], ['1', 0, 0.75, 'oth-'], ['7', -1, 0.25, 'ers'], ['1', 0, 0.75, 'Thou'], ['6', -1, 0.25, 'art']] },
+    { chords: [['1', 4]], melody: [['5', -1, 2, 'call-'], ['1', 0, 2, 'ing,']] },
+    { chords: [['5:7', 2], ['1/5', 2]], melody: [['2', 0, 1.5, 'Do'], ['1', 0, 0.5, 'not'], ['3', 0, 1, 'pass'], ['2', 0, 1, 'me']] },
+    { chords: [['1', 4]], melody: [['1', 0, 4, 'by.']] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 8 }, { name: 'Refrain', from: 9, to: 16 }],
+  levels: {
+    easy: [[['1', 2], ['4', 2]], '1', [['5', 2], ['1', 2]], '1', [['1', 2], ['4', 2]], '1', [['5', 2], ['1', 2]], '1', '1', [['5', 2], ['4', 2]], '1', '5', [['1', 2], ['4', 2]], '1', [['5', 2], ['1', 2]], '1'],
+    gospel: [[['1:add9', 2], ['4:maj7', 2]], [['1:add9', 3], ['4/5', 1]], [['2:m7/5', 2], ['1/5', 2]], '1:add9', [['1:add9', 2], ['4:maj7', 2]], [['1:add9', 3], ['4/5', 1]], [['2:m7/5', 2], ['1/5', 2]], '1:add9', [['1:add9', 3], ['6:7', 1]], [['2:m7', 2], ['4:maj7', 2]], [['1:add9', 3], ['4/5', 1]], '2:m7/5', [['1:add9', 2], ['4:maj7', 2]], [['1:add9', 3], ['4/5', 1]], [['2:m7/5', 2], ['1/5', 2]], '1:69'],
+  },
+  tips: ["The dotted rhythm (long-short) on \"Pass me not, O gentle\" gives this hymn its pleading feel.", "The refrain opens on the high 5: \"Saviour, Saviour\". Hold those notes for their full value.", "Only 1, 4, 5 and 2m chords: play it slowly with the pedal."],
+};

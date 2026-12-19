@@ -1,0 +1,30 @@
+// All Hail the Power of Jesus' Name — public domain. Words Edward Perronet, 1779; music CORONATION, Oliver Holden, 1793.
+export default {
+  id: 'h-all-hail-the-power', title: "All Hail the Power of Jesus' Name", category: 'hymn', rights: 'public-domain',
+  credit: "Words Edward Perronet, 1779; music CORONATION, Oliver Holden, 1793",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (All Hail the Power of Jesus' Name, tune Coronation).",
+  key: 'F', time: '4/4', bpm: 100,
+  pickup: [['5', -1, 1, 'All']],
+  bars: [
+    { chords: [['1', 4]], melody: [['1', 0, 1, 'hail'], ['1', 0, 1, 'the'], ['3', 0, 1, "pow'r"], ['3', 0, 1, 'of']] },
+    { chords: [['5:7', 4]], melody: [['2', 0, 1, 'Je-'], ['1', 0, 1, "sus'"], ['2', 0, 1, 'name!'], ['3', 0, 1, 'Let']] },
+    { chords: [['5:7', 2], ['1/5', 2]], melody: [['2', 0, 1, 'an-'], ['1', 0, 1, 'gels'], ['3', 0, 1, 'pros-'], ['2', 0, 1, 'trate']] },
+    { chords: [['1', 4]], melody: [['1', 0, 3, 'fall;'], ['2', 0, 1, 'Bring']] },
+    { chords: [['1', 2], ['6:m', 2]], melody: [['3', 0, 1, 'forth'], ['2', 0, 1, 'the'], ['1', 0, 1, 'roy-'], ['3', 0, 1, 'al']] },
+    { chords: [['3:m', 2], ['1', 2]], melody: [['5', 0, 0.5, 'di-'], ['4', 0, 0.5], ['3', 0, 0.5, 'a-'], ['2', 0, 0.5], ['3', 0, 1, 'dem,'], ['5', 0, 1, 'And']] },
+    { chords: [['1', 2], ['5/7', 2]], melody: [['5', 0, 2, 'crown'], ['5', 0, 2, 'Him']] },
+    { chords: [['6:m', 2], ['5', 2]], melody: [['6', 0, 2, 'Lord'], ['5', 0, 1, 'of'], ['#4', 0, 1]] },
+    { chords: [['5', 4]], melody: [['5', 0, 3, 'all.'], ['3', 0, 1, 'Bring']] },
+    { chords: [['1', 2], ['1/3', 2]], melody: [['5', 0, 1, 'forth'], ['3', 0, 1, 'the'], ['1', 0, 1, 'roy-'], ['3', 0, 1, 'al']] },
+    { chords: [['5:7', 4]], melody: [['2', 0, 0.5, 'di-'], ['1', 0, 0.5], ['2', 0, 0.5, 'a-'], ['3', 0, 0.5], ['2', 0, 1, 'dem,'], ['1', 0, 1, 'And']] },
+    { chords: [['1/3', 2], ['4', 2]], melody: [['5', 0, 2, 'crown'], ['4', 0, 2, 'Him']] },
+    { chords: [['1/5', 2], ['5', 2]], melody: [['3', 0, 1.5, 'Lord'], ['4', 0, 0.5], ['2', 0, 1], ['2', 0, 1, 'of']] },
+    { chords: [['1', 4]], melody: [['1', 0, 3, 'all.'], ['r', 0, 1]] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 14 }],
+  levels: {
+    easy: ['1', '5', [['5', 2], ['1', 2]], '1', '1', '1', [['1', 2], ['5', 2]], [['4', 2], ['5', 2]], '5', '1', '5', [['1', 2], ['4', 2]], [['1', 2], ['5', 2]], '1'],
+    gospel: ['1:add9', '2:m7/5', [['2:m7/5', 2], ['1/5', 2]], '1:add9', [['1:add9', 2], ['6:m7', 2]], [['3:m7', 2], ['1:add9', 2]], [['1:add9', 2], ['5/7', 2]], [['6:m7', 2], ['2:m7/5', 2]], '2:m7/5', [['1:add9', 2], ['1/3', 2]], '2:m7/5', [['1/3', 2], ['4:maj7', 1], ['5:7', 1]], [['1/5', 2], ['2:m7/5', 2]], '1:69'],
+  },
+  tips: ["CORONATION is the American tune; British books often use MILES LANE or DIADEM instead.", "\"Crown Him Lord of all\" is sung twice. Make the second time bigger.", "Each line starts with a pickup on beat 4."],
+};

@@ -1,0 +1,33 @@
+// Just As I Am — public domain. Words Charlotte Elliott, 1835; music WOODWORTH, William B. Bradbury, 1849.
+export default {
+  id: 'h-just-as-i-am', title: "Just As I Am", category: 'hymn', rights: 'public-domain',
+  credit: "Words Charlotte Elliott, 1835; music WOODWORTH, William B. Bradbury, 1849",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (Just As I Am, tune Woodworth).",
+  key: 'D', time: '3/4', bpm: 80,
+  pickup: [['1', 0, 0.5, 'Just'], ['2', 0, 0.5]],
+  bars: [
+    { chords: [['1', 3]], melody: [['3', 0, 2, 'as'], ['3', 0, 1, 'I']] },
+    { chords: [['1', 3]], melody: [['5', 0, 1.5, 'am,'], ['4', 0, 0.5], ['3', 0, 1, 'with-']] },
+    { chords: [['5:7', 3]], melody: [['2', 0, 1.5, 'out'], ['3', 0, 0.5], ['4', 0, 1, 'one']] },
+    { chords: [['1', 3]], melody: [['3', 0, 2, 'plea,'], ['5', 0, 1, 'But']] },
+    { chords: [['1', 1], ['5', 1], ['1/3', 1]], melody: [['5', 0, 1, 'that'], ['2', 0, 1], ['3', 0, 1, 'Thy']] },
+    { chords: [['4', 3]], melody: [['4', 0, 2, 'blood'], ['6', 0, 1, 'was']] },
+    { chords: [['4', 2], ['1', 1]], melody: [['6', 0, 2, 'shed'], ['5', 0, 1, 'for']] },
+    { chords: [['1', 3]], melody: [['3', 0, 2, 'me,'], ['1', 0, 0.5, 'And'], ['2', 0, 0.5]] },
+    { chords: [['1', 3]], melody: [['3', 0, 2, 'that'], ['3', 0, 1, 'Thou']] },
+    { chords: [['1', 3]], melody: [['5', 0, 1.5, "bidd'st"], ['4', 0, 0.5], ['3', 0, 1, 'me']] },
+    { chords: [['4', 3]], melody: [['6', 0, 2, 'come'], ['6', 0, 1, 'to']] },
+    { chords: [['4', 3]], melody: [['1', 1, 1.5, 'Thee,'], ['7', 0, 0.5], ['6', 0, 1, 'O']] },
+    { chords: [['1', 3]], melody: [['5', 0, 2, 'Lamb'], ['5', 0, 1, 'of']] },
+    { chords: [['1', 3]], melody: [['5', 0, 1.5, 'God,'], ['4', 0, 0.5], ['3', 0, 1, 'I']] },
+    { chords: [['5', 3]], melody: [['2', 0, 3, 'come,']] },
+    { chords: [['5:7', 3]], melody: [['5', 0, 3, 'I']] },
+    { chords: [['1', 3]], melody: [['3', 0, 2, 'come.'], ['r', 0, 1]] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 17 }],
+  levels: {
+    easy: ['1', '1', '5', '1', [['1', 1], ['5', 1], ['1', 1]], '4', [['4', 2], ['1', 1]], '1', '1', '1', '4', '4', '1', '1', '5', '5', '1'],
+    gospel: ['1:add9', '1:add9', '2:m7/5', '1:add9', [['1:add9', 1], ['2:m7/5', 1], ['1/3', 1]], '4:maj7', [['4:maj7', 2], ['1:add9', 1]], '1:add9', '1:add9', [['1:add9', 2], ['1:7', 1]], '4:maj7', '4:maj7', '1:add9', '1:add9', '2:m7/5', '2:m7/5', '1:69'],
+  },
+  tips: ["The classic altar-call hymn. Play it slowly and gently in 3.", "The first note \"Just\" is two quick notes sliding upward (1-2). Play them smoothly.", "Repeat the verse quietly as people come forward; the chords never change, so you can keep playing."],
+};

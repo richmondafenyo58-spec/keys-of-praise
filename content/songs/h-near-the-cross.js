@@ -1,0 +1,31 @@
+// Jesus, Keep Me Near the Cross — public domain. Words Fanny J. Crosby, 1869; music NEAR THE CROSS, William H. Doane, 1869.
+export default {
+  id: 'h-near-the-cross', title: "Jesus, Keep Me Near the Cross", category: 'hymn', rights: 'public-domain',
+  credit: "Words Fanny J. Crosby, 1869; music NEAR THE CROSS, William H. Doane, 1869",
+  source: "Melody and harmony transcribed from the public-domain score and MIDI at the Cyber Hymnal (hymntime.com/tch) (Jesus, Keep Me Near the Cross, tune Near the Cross).",
+  key: 'F', time: '6/4', bpm: 110,
+  bars: [
+    { chords: [['1', 6]], melody: [['3', 0, 2, 'Je-'], ['4', 0, 1, 'sus,'], ['3', 0, 2, 'keep'], ['2', 0, 1, 'me']] },
+    { chords: [['6:m', 3], ['4', 3]], melody: [['1', 0, 2, 'near'], ['6', -1, 1, 'the'], ['6', -1, 3, 'cross,']] },
+    { chords: [['1', 6]], melody: [['5', -1, 2, 'There'], ['1', 0, 1, 'a'], ['1', 0, 2, 'pre-'], ['3', 0, 1, 'cious']] },
+    { chords: [['1/5', 3], ['5', 3]], melody: [['3', 0, 3, 'foun-'], ['2', 0, 3, 'tain']] },
+    { chords: [['1', 6]], melody: [['3', 0, 2, 'Free'], ['4', 0, 1, 'to'], ['3', 0, 2, 'all,'], ['2', 0, 1, 'a']] },
+    { chords: [['6:m', 3], ['4', 3]], melody: [['1', 0, 2, 'heal-'], ['6', -1, 1, 'ing'], ['6', -1, 3, 'stream']] },
+    { chords: [['1/5', 6]], melody: [['5', -1, 2, 'Flows'], ['1', 0, 1, 'from'], ['1', 0, 2, 'Cal-'], ['7', -1, 1, "v'ry's"]] },
+    { chords: [['5:7', 3], ['1', 3]], melody: [['2', 0, 3, 'moun-'], ['1', 0, 3, 'tain.']] },
+    { chords: [['1', 6]], melody: [['3', 0, 2, 'In'], ['5', 0, 1, 'the'], ['5', 0, 3, 'cross,']] },
+    { chords: [['4', 6]], melody: [['4', 0, 2, 'in'], ['6', 0, 1, 'the'], ['6', 0, 3, 'cross,']] },
+    { chords: [['1', 6]], melody: [['5', 0, 2, 'Be'], ['6', 0, 1, 'my'], ['5', 0, 2, 'glo-'], ['3', 0, 1, 'ry']] },
+    { chords: [['1/5', 3], ['5', 3]], melody: [['3', 0, 3, 'ev-'], ['2', 0, 3, 'er;']] },
+    { chords: [['1', 6]], melody: [['3', 0, 2, 'Till'], ['4', 0, 1, 'my'], ['3', 0, 2, 'rap-'], ['2', 0, 1, 'tured']] },
+    { chords: [['6:m', 3], ['4', 3]], melody: [['1', 0, 2, 'soul'], ['6', -1, 1, 'shall'], ['6', -1, 3, 'find']] },
+    { chords: [['1/5', 6]], melody: [['5', -1, 2, 'Rest'], ['1', 0, 1, 'be-'], ['1', 0, 2, 'yond'], ['7', -1, 1, 'the']] },
+    { chords: [['5:7', 3], ['1', 3]], melody: [['2', 0, 3, 'riv-'], ['1', 0, 3, 'er.']] },
+  ],
+  sections: [{ name: 'Verse', from: 1, to: 8 }, { name: 'Refrain', from: 9, to: 16 }],
+  levels: {
+    easy: ['1', [['1', 3], ['4', 3]], '1', [['1', 3], ['5', 3]], '1', [['1', 3], ['4', 3]], '1', [['5', 3], ['1', 3]], '1', '4', '1', [['1', 3], ['5', 3]], '1', [['1', 3], ['4', 3]], '1', [['5', 3], ['1', 3]]],
+    gospel: [[['1:add9', 5], ['3:7', 1]], [['6:m7', 3], ['4:maj7', 3]], '1:add9', [['1/5', 3], ['2:m7/5', 3]], [['1:add9', 5], ['3:7', 1]], [['6:m7', 3], ['4:maj7', 3]], '1/5', [['2:m7/5', 3], ['1:add9', 3]], [['1:add9', 5], ['1:7', 1]], '4:maj7', '1:add9', [['1/5', 3], ['2:m7/5', 3]], [['1:add9', 5], ['3:7', 1]], [['6:m7', 3], ['4:maj7', 3]], '1/5', [['2:m7/5', 3], ['1:69', 3]]],
+  },
+  tips: ["6/4 time: two big beats per bar (1-2-3, 4-5-6). Most notes are long, so count carefully.", "The refrain \"In the cross\" climbs up 3-5-5 then 4-6-6: make it swell.", "Only the 1, 4 and 5 chords plus one 6m: an easy hymn for beginners."],
+};
